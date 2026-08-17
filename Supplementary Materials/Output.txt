@@ -1,0 +1,2108 @@
+[186, 202, 213, 224, 229, 312, 331, 388, 564, 595, 613, 635, 669, 672, 686, 776, 787, 832, 942, 978]
+Baseline learned-model JS:
+  x: 0.052386
+  y: 0.055123
+  z: 0.053756
+Starting job 1/1420: scale=0.000, seed=186
+Starting job 2/1420: scale=0.010, seed=186
+Starting job 3/1420: scale=0.020, seed=186
+Starting job 4/1420: scale=0.030, seed=186
+Starting job 5/1420: scale=0.040, seed=186
+Starting job 6/1420: scale=0.050, seed=186
+Starting job 7/1420: scale=0.060, seed=186
+Starting job 8/1420: scale=0.070, seed=186
+Starting job 9/1420: scale=0.080, seed=186
+Starting job 10/1420: scale=0.090, seed=186
+Finished job 10/1420: scale=0.090, seed=186, took 3.48s | ETA 59.6 min
+Starting job 11/1420: scale=0.100, seed=186
+Starting job 12/1420: scale=0.112, seed=186
+Starting job 13/1420: scale=0.123, seed=186
+Starting job 14/1420: scale=0.135, seed=186
+Starting job 15/1420: scale=0.147, seed=186
+Starting job 16/1420: scale=0.158, seed=186
+Starting job 17/1420: scale=0.170, seed=186
+Starting job 18/1420: scale=0.182, seed=186
+Starting job 19/1420: scale=0.193, seed=186
+Starting job 20/1420: scale=0.205, seed=186
+Finished job 20/1420: scale=0.205, seed=186, took 2.51s | ETA 62.0 min
+Starting job 21/1420: scale=0.217, seed=186
+Starting job 22/1420: scale=0.228, seed=186
+Starting job 23/1420: scale=0.240, seed=186
+Starting job 24/1420: scale=0.252, seed=186
+Starting job 25/1420: scale=0.263, seed=186
+Starting job 26/1420: scale=0.275, seed=186
+Starting job 27/1420: scale=0.287, seed=186
+Starting job 28/1420: scale=0.298, seed=186
+Starting job 29/1420: scale=0.310, seed=186
+Starting job 30/1420: scale=0.322, seed=186
+Finished job 30/1420: scale=0.322, seed=186, took 3.04s | ETA 64.2 min
+Starting job 31/1420: scale=0.333, seed=186
+Starting job 32/1420: scale=0.345, seed=186
+Starting job 33/1420: scale=0.357, seed=186
+Starting job 34/1420: scale=0.368, seed=186
+Starting job 35/1420: scale=0.380, seed=186
+Starting job 36/1420: scale=0.392, seed=186
+Starting job 37/1420: scale=0.403, seed=186
+Starting job 38/1420: scale=0.415, seed=186
+Starting job 39/1420: scale=0.427, seed=186
+Starting job 40/1420: scale=0.438, seed=186
+Finished job 40/1420: scale=0.438, seed=186, took 2.67s | ETA 64.6 min
+Starting job 41/1420: scale=0.450, seed=186
+Starting job 42/1420: scale=0.462, seed=186
+Starting job 43/1420: scale=0.473, seed=186
+Starting job 44/1420: scale=0.485, seed=186
+Starting job 45/1420: scale=0.497, seed=186
+Starting job 46/1420: scale=0.508, seed=186
+Starting job 47/1420: scale=0.520, seed=186
+Starting job 48/1420: scale=0.532, seed=186
+Starting job 49/1420: scale=0.543, seed=186
+Starting job 50/1420: scale=0.555, seed=186
+[safe_js -> nan] seed=186, scale=0.555, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.555, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.555, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 50/1420: scale=0.555, seed=186, took 0.01s [blowup_event] | ETA 62.2 min
+Starting job 51/1420: scale=0.567, seed=186
+[safe_js -> nan] seed=186, scale=0.5666666666666667, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.5666666666666667, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.5666666666666667, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 51/1420: scale=0.567, seed=186, took 0.00s [blowup_event] | ETA 61.0 min
+Starting job 52/1420: scale=0.578, seed=186
+[safe_js -> nan] seed=186, scale=0.5783333333333334, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.5783333333333334, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.5783333333333334, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 52/1420: scale=0.578, seed=186, took 0.01s [blowup_event] | ETA 59.7 min
+Starting job 53/1420: scale=0.590, seed=186
+[safe_js -> nan] seed=186, scale=0.5900000000000001, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.5900000000000001, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.5900000000000001, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 53/1420: scale=0.590, seed=186, took 0.01s [blowup_event] | ETA 58.6 min
+Starting job 54/1420: scale=0.602, seed=186
+[safe_js -> nan] seed=186, scale=0.6016666666666667, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.6016666666666667, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.6016666666666667, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 54/1420: scale=0.602, seed=186, took 0.01s [blowup_event] | ETA 57.5 min
+Starting job 55/1420: scale=0.613, seed=186
+[safe_js -> nan] seed=186, scale=0.6133333333333333, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.6133333333333333, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.6133333333333333, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 55/1420: scale=0.613, seed=186, took 0.00s [blowup_event] | ETA 56.4 min
+Starting job 56/1420: scale=0.625, seed=186
+[safe_js -> nan] seed=186, scale=0.625, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.625, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.625, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 56/1420: scale=0.625, seed=186, took 0.01s [blowup_event] | ETA 55.3 min
+Starting job 57/1420: scale=0.637, seed=186
+[safe_js -> nan] seed=186, scale=0.6366666666666667, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.6366666666666667, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.6366666666666667, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 57/1420: scale=0.637, seed=186, took 0.01s [blowup_event] | ETA 54.3 min
+Starting job 58/1420: scale=0.648, seed=186
+[safe_js -> nan] seed=186, scale=0.6483333333333333, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.6483333333333333, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.6483333333333333, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 58/1420: scale=0.648, seed=186, took 0.01s [blowup_event] | ETA 53.4 min
+Starting job 59/1420: scale=0.660, seed=186
+[safe_js -> nan] seed=186, scale=0.66, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.66, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.66, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 59/1420: scale=0.660, seed=186, took 0.01s [blowup_event] | ETA 52.4 min
+Starting job 60/1420: scale=0.672, seed=186
+[safe_js -> nan] seed=186, scale=0.6716666666666666, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.6716666666666666, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.6716666666666666, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 60/1420: scale=0.672, seed=186, took 0.01s [blowup_event] | ETA 51.5 min
+Starting job 61/1420: scale=0.683, seed=186
+[safe_js -> nan] seed=186, scale=0.6833333333333333, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.6833333333333333, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.6833333333333333, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 61/1420: scale=0.683, seed=186, took 0.01s [blowup_event] | ETA 50.6 min
+Starting job 62/1420: scale=0.695, seed=186
+[safe_js -> nan] seed=186, scale=0.695, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.695, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.695, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 62/1420: scale=0.695, seed=186, took 0.02s [blowup_event] | ETA 49.8 min
+Starting job 63/1420: scale=0.707, seed=186
+[safe_js -> nan] seed=186, scale=0.7066666666666667, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.7066666666666667, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.7066666666666667, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 63/1420: scale=0.707, seed=186, took 0.01s [blowup_event] | ETA 49.0 min
+Starting job 64/1420: scale=0.718, seed=186
+[safe_js -> nan] seed=186, scale=0.7183333333333334, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.7183333333333334, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.7183333333333334, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 64/1420: scale=0.718, seed=186, took 0.01s [blowup_event] | ETA 48.2 min
+Starting job 65/1420: scale=0.730, seed=186
+[safe_js -> nan] seed=186, scale=0.73, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.73, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.73, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 65/1420: scale=0.730, seed=186, took 0.01s [blowup_event] | ETA 47.4 min
+Starting job 66/1420: scale=0.742, seed=186
+[safe_js -> nan] seed=186, scale=0.7416666666666667, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.7416666666666667, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.7416666666666667, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 66/1420: scale=0.742, seed=186, took 0.01s [blowup_event] | ETA 46.6 min
+Starting job 67/1420: scale=0.753, seed=186
+[safe_js -> nan] seed=186, scale=0.7533333333333333, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.7533333333333333, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.7533333333333333, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 67/1420: scale=0.753, seed=186, took 0.01s [blowup_event] | ETA 45.9 min
+Starting job 68/1420: scale=0.765, seed=186
+[safe_js -> nan] seed=186, scale=0.765, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.765, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.765, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 68/1420: scale=0.765, seed=186, took 0.01s [blowup_event] | ETA 45.2 min
+Starting job 69/1420: scale=0.777, seed=186
+[safe_js -> nan] seed=186, scale=0.7766666666666667, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.7766666666666667, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.7766666666666667, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 69/1420: scale=0.777, seed=186, took 0.01s [blowup_event] | ETA 44.5 min
+Starting job 70/1420: scale=0.788, seed=186
+[safe_js -> nan] seed=186, scale=0.7883333333333333, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.7883333333333333, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.7883333333333333, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 70/1420: scale=0.788, seed=186, took 0.01s [blowup_event] | ETA 43.9 min
+Starting job 71/1420: scale=0.800, seed=186
+[safe_js -> nan] seed=186, scale=0.8, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.8, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=186, scale=0.8, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 71/1420: scale=0.800, seed=186, took 0.02s [blowup_event] | ETA 43.2 min
+Starting job 72/1420: scale=0.000, seed=202
+Starting job 73/1420: scale=0.010, seed=202
+Starting job 74/1420: scale=0.020, seed=202
+Starting job 75/1420: scale=0.030, seed=202
+Starting job 76/1420: scale=0.040, seed=202
+Starting job 77/1420: scale=0.050, seed=202
+Starting job 78/1420: scale=0.060, seed=202
+Starting job 79/1420: scale=0.070, seed=202
+Starting job 80/1420: scale=0.080, seed=202
+Finished job 80/1420: scale=0.080, seed=202, took 2.57s | ETA 44.4 min
+Starting job 81/1420: scale=0.090, seed=202
+Starting job 82/1420: scale=0.100, seed=202
+Starting job 83/1420: scale=0.112, seed=202
+Starting job 84/1420: scale=0.123, seed=202
+Starting job 85/1420: scale=0.135, seed=202
+Starting job 86/1420: scale=0.147, seed=202
+Starting job 87/1420: scale=0.158, seed=202
+Starting job 88/1420: scale=0.170, seed=202
+Starting job 89/1420: scale=0.182, seed=202
+Starting job 90/1420: scale=0.193, seed=202
+Finished job 90/1420: scale=0.193, seed=202, took 2.36s | ETA 45.2 min
+Starting job 91/1420: scale=0.205, seed=202
+Starting job 92/1420: scale=0.217, seed=202
+Starting job 93/1420: scale=0.228, seed=202
+Starting job 94/1420: scale=0.240, seed=202
+Starting job 95/1420: scale=0.252, seed=202
+Starting job 96/1420: scale=0.263, seed=202
+Starting job 97/1420: scale=0.275, seed=202
+Starting job 98/1420: scale=0.287, seed=202
+Starting job 99/1420: scale=0.298, seed=202
+Starting job 100/1420: scale=0.310, seed=202
+Finished job 100/1420: scale=0.310, seed=202, took 2.02s | ETA 45.1 min
+Starting job 101/1420: scale=0.322, seed=202
+Starting job 102/1420: scale=0.333, seed=202
+Starting job 103/1420: scale=0.345, seed=202
+Starting job 104/1420: scale=0.357, seed=202
+Starting job 105/1420: scale=0.368, seed=202
+Starting job 106/1420: scale=0.380, seed=202
+Starting job 107/1420: scale=0.392, seed=202
+Starting job 108/1420: scale=0.403, seed=202
+Starting job 109/1420: scale=0.415, seed=202
+Starting job 110/1420: scale=0.427, seed=202
+Finished job 110/1420: scale=0.427, seed=202, took 2.08s | ETA 44.8 min
+Starting job 111/1420: scale=0.438, seed=202
+Starting job 112/1420: scale=0.450, seed=202
+Starting job 113/1420: scale=0.462, seed=202
+Starting job 114/1420: scale=0.473, seed=202
+Starting job 115/1420: scale=0.485, seed=202
+Starting job 116/1420: scale=0.497, seed=202
+Starting job 117/1420: scale=0.508, seed=202
+Starting job 118/1420: scale=0.520, seed=202
+Starting job 119/1420: scale=0.532, seed=202
+Starting job 120/1420: scale=0.543, seed=202
+Finished job 120/1420: scale=0.543, seed=202, took 1.68s | ETA 44.0 min
+Starting job 121/1420: scale=0.555, seed=202
+Starting job 122/1420: scale=0.567, seed=202
+Starting job 123/1420: scale=0.578, seed=202
+Starting job 124/1420: scale=0.590, seed=202
+Starting job 125/1420: scale=0.602, seed=202
+Starting job 126/1420: scale=0.613, seed=202
+Starting job 127/1420: scale=0.625, seed=202
+Starting job 128/1420: scale=0.637, seed=202
+Starting job 129/1420: scale=0.648, seed=202
+Starting job 130/1420: scale=0.660, seed=202
+Finished job 130/1420: scale=0.660, seed=202, took 1.39s | ETA 42.8 min
+Starting job 131/1420: scale=0.672, seed=202
+Starting job 132/1420: scale=0.683, seed=202
+Starting job 133/1420: scale=0.695, seed=202
+Starting job 134/1420: scale=0.707, seed=202
+Starting job 135/1420: scale=0.718, seed=202
+Starting job 136/1420: scale=0.730, seed=202
+Starting job 137/1420: scale=0.742, seed=202
+Starting job 138/1420: scale=0.753, seed=202
+Starting job 139/1420: scale=0.765, seed=202
+Starting job 140/1420: scale=0.777, seed=202
+Finished job 140/1420: scale=0.777, seed=202, took 0.31s | ETA 40.2 min
+Starting job 141/1420: scale=0.788, seed=202
+Starting job 142/1420: scale=0.800, seed=202
+Starting job 143/1420: scale=0.000, seed=213
+Starting job 144/1420: scale=0.010, seed=213
+Starting job 145/1420: scale=0.020, seed=213
+Starting job 146/1420: scale=0.030, seed=213
+Starting job 147/1420: scale=0.040, seed=213
+Starting job 148/1420: scale=0.050, seed=213
+Starting job 149/1420: scale=0.060, seed=213
+Starting job 150/1420: scale=0.070, seed=213
+Finished job 150/1420: scale=0.070, seed=213, took 2.75s | ETA 40.4 min
+Starting job 151/1420: scale=0.080, seed=213
+Starting job 152/1420: scale=0.090, seed=213
+Starting job 153/1420: scale=0.100, seed=213
+Starting job 154/1420: scale=0.112, seed=213
+Starting job 155/1420: scale=0.123, seed=213
+Starting job 156/1420: scale=0.135, seed=213
+Starting job 157/1420: scale=0.147, seed=213
+Starting job 158/1420: scale=0.158, seed=213
+Starting job 159/1420: scale=0.170, seed=213
+Starting job 160/1420: scale=0.182, seed=213
+Finished job 160/1420: scale=0.182, seed=213, took 2.60s | ETA 41.0 min
+Starting job 161/1420: scale=0.193, seed=213
+Starting job 162/1420: scale=0.205, seed=213
+Starting job 163/1420: scale=0.217, seed=213
+Starting job 164/1420: scale=0.228, seed=213
+Starting job 165/1420: scale=0.240, seed=213
+Starting job 166/1420: scale=0.252, seed=213
+Starting job 167/1420: scale=0.263, seed=213
+Starting job 168/1420: scale=0.275, seed=213
+Starting job 169/1420: scale=0.287, seed=213
+Starting job 170/1420: scale=0.298, seed=213
+Finished job 170/1420: scale=0.298, seed=213, took 0.51s | ETA 39.6 min
+Starting job 171/1420: scale=0.310, seed=213
+Starting job 172/1420: scale=0.322, seed=213
+Starting job 173/1420: scale=0.333, seed=213
+Starting job 174/1420: scale=0.345, seed=213
+Starting job 175/1420: scale=0.357, seed=213
+Starting job 176/1420: scale=0.368, seed=213
+Starting job 177/1420: scale=0.380, seed=213
+Starting job 178/1420: scale=0.392, seed=213
+Starting job 179/1420: scale=0.403, seed=213
+Starting job 180/1420: scale=0.415, seed=213
+Finished job 180/1420: scale=0.415, seed=213, took 0.40s | ETA 37.6 min
+Starting job 181/1420: scale=0.427, seed=213
+Starting job 182/1420: scale=0.438, seed=213
+Starting job 183/1420: scale=0.450, seed=213
+Starting job 184/1420: scale=0.462, seed=213
+Starting job 185/1420: scale=0.473, seed=213
+Starting job 186/1420: scale=0.485, seed=213
+Starting job 187/1420: scale=0.497, seed=213
+Starting job 188/1420: scale=0.508, seed=213
+Starting job 189/1420: scale=0.520, seed=213
+Starting job 190/1420: scale=0.532, seed=213
+Finished job 190/1420: scale=0.532, seed=213, took 0.30s | ETA 35.7 min
+Starting job 191/1420: scale=0.543, seed=213
+Starting job 192/1420: scale=0.555, seed=213
+Starting job 193/1420: scale=0.567, seed=213
+Starting job 194/1420: scale=0.578, seed=213
+Starting job 195/1420: scale=0.590, seed=213
+Starting job 196/1420: scale=0.602, seed=213
+Starting job 197/1420: scale=0.613, seed=213
+Starting job 198/1420: scale=0.625, seed=213
+Starting job 199/1420: scale=0.637, seed=213
+Starting job 200/1420: scale=0.648, seed=213
+Finished job 200/1420: scale=0.648, seed=213, took 0.18s | ETA 33.9 min
+Starting job 201/1420: scale=0.660, seed=213
+Starting job 202/1420: scale=0.672, seed=213
+Starting job 203/1420: scale=0.683, seed=213
+Starting job 204/1420: scale=0.695, seed=213
+Starting job 205/1420: scale=0.707, seed=213
+Starting job 206/1420: scale=0.718, seed=213
+Starting job 207/1420: scale=0.730, seed=213
+Starting job 208/1420: scale=0.742, seed=213
+Starting job 209/1420: scale=0.753, seed=213
+Starting job 210/1420: scale=0.765, seed=213
+Finished job 210/1420: scale=0.765, seed=213, took 0.19s | ETA 32.2 min
+Starting job 211/1420: scale=0.777, seed=213
+[safe_js -> nan] seed=213, scale=0.7766666666666667, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=213, scale=0.7766666666666667, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=213, scale=0.7766666666666667, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 211/1420: scale=0.777, seed=213, took 0.01s [blowup_event] | ETA 32.0 min
+Starting job 212/1420: scale=0.788, seed=213
+[safe_js -> nan] seed=213, scale=0.7883333333333333, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=213, scale=0.7883333333333333, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=213, scale=0.7883333333333333, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 212/1420: scale=0.788, seed=213, took 0.01s [blowup_event] | ETA 31.9 min
+Starting job 213/1420: scale=0.800, seed=213
+[safe_js -> nan] seed=213, scale=0.8, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=213, scale=0.8, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=213, scale=0.8, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 213/1420: scale=0.800, seed=213, took 0.02s [blowup_event] | ETA 31.7 min
+Starting job 214/1420: scale=0.000, seed=224
+Starting job 215/1420: scale=0.010, seed=224
+Starting job 216/1420: scale=0.020, seed=224
+Starting job 217/1420: scale=0.030, seed=224
+Starting job 218/1420: scale=0.040, seed=224
+Starting job 219/1420: scale=0.050, seed=224
+Starting job 220/1420: scale=0.060, seed=224
+Finished job 220/1420: scale=0.060, seed=224, took 2.80s | ETA 32.2 min
+Starting job 221/1420: scale=0.070, seed=224
+Starting job 222/1420: scale=0.080, seed=224
+Starting job 223/1420: scale=0.090, seed=224
+Starting job 224/1420: scale=0.100, seed=224
+Starting job 225/1420: scale=0.112, seed=224
+Starting job 226/1420: scale=0.123, seed=224
+Starting job 227/1420: scale=0.135, seed=224
+Starting job 228/1420: scale=0.147, seed=224
+Starting job 229/1420: scale=0.158, seed=224
+Starting job 230/1420: scale=0.170, seed=224
+Finished job 230/1420: scale=0.170, seed=224, took 4.90s | ETA 34.0 min
+Starting job 231/1420: scale=0.182, seed=224
+Starting job 232/1420: scale=0.193, seed=224
+Starting job 233/1420: scale=0.205, seed=224
+Starting job 234/1420: scale=0.217, seed=224
+Starting job 235/1420: scale=0.228, seed=224
+Starting job 236/1420: scale=0.240, seed=224
+Starting job 237/1420: scale=0.252, seed=224
+Starting job 238/1420: scale=0.263, seed=224
+Starting job 239/1420: scale=0.275, seed=224
+Starting job 240/1420: scale=0.287, seed=224
+Finished job 240/1420: scale=0.287, seed=224, took 4.63s | ETA 35.9 min
+Starting job 241/1420: scale=0.298, seed=224
+Starting job 242/1420: scale=0.310, seed=224
+Starting job 243/1420: scale=0.322, seed=224
+Starting job 244/1420: scale=0.333, seed=224
+Starting job 245/1420: scale=0.345, seed=224
+Starting job 246/1420: scale=0.357, seed=224
+Starting job 247/1420: scale=0.368, seed=224
+Starting job 248/1420: scale=0.380, seed=224
+Starting job 249/1420: scale=0.392, seed=224
+Starting job 250/1420: scale=0.403, seed=224
+Finished job 250/1420: scale=0.403, seed=224, took 4.40s | ETA 37.3 min
+Starting job 251/1420: scale=0.415, seed=224
+Starting job 252/1420: scale=0.427, seed=224
+Starting job 253/1420: scale=0.438, seed=224
+Starting job 254/1420: scale=0.450, seed=224
+Starting job 255/1420: scale=0.462, seed=224
+Starting job 256/1420: scale=0.473, seed=224
+Starting job 257/1420: scale=0.485, seed=224
+Starting job 258/1420: scale=0.497, seed=224
+Starting job 259/1420: scale=0.508, seed=224
+Starting job 260/1420: scale=0.520, seed=224
+Finished job 260/1420: scale=0.520, seed=224, took 3.71s | ETA 38.3 min
+Starting job 261/1420: scale=0.532, seed=224
+Starting job 262/1420: scale=0.543, seed=224
+Starting job 263/1420: scale=0.555, seed=224
+Starting job 264/1420: scale=0.567, seed=224
+Starting job 265/1420: scale=0.578, seed=224
+Starting job 266/1420: scale=0.590, seed=224
+Starting job 267/1420: scale=0.602, seed=224
+Starting job 268/1420: scale=0.613, seed=224
+Starting job 269/1420: scale=0.625, seed=224
+Starting job 270/1420: scale=0.637, seed=224
+Finished job 270/1420: scale=0.637, seed=224, took 0.77s | ETA 37.3 min
+Starting job 271/1420: scale=0.648, seed=224
+Starting job 272/1420: scale=0.660, seed=224
+Starting job 273/1420: scale=0.672, seed=224
+Starting job 274/1420: scale=0.683, seed=224
+Starting job 275/1420: scale=0.695, seed=224
+Starting job 276/1420: scale=0.707, seed=224
+Starting job 277/1420: scale=0.718, seed=224
+Starting job 278/1420: scale=0.730, seed=224
+Starting job 279/1420: scale=0.742, seed=224
+Starting job 280/1420: scale=0.753, seed=224
+Finished job 280/1420: scale=0.753, seed=224, took 0.61s | ETA 36.2 min
+Starting job 281/1420: scale=0.765, seed=224
+Starting job 282/1420: scale=0.777, seed=224
+Starting job 283/1420: scale=0.788, seed=224
+Starting job 284/1420: scale=0.800, seed=224
+Starting job 285/1420: scale=0.000, seed=229
+Starting job 286/1420: scale=0.010, seed=229
+Starting job 287/1420: scale=0.020, seed=229
+Starting job 288/1420: scale=0.030, seed=229
+Starting job 289/1420: scale=0.040, seed=229
+Starting job 290/1420: scale=0.050, seed=229
+Finished job 290/1420: scale=0.050, seed=229, took 3.65s | ETA 36.2 min
+Starting job 291/1420: scale=0.060, seed=229
+Starting job 292/1420: scale=0.070, seed=229
+Starting job 293/1420: scale=0.080, seed=229
+Starting job 294/1420: scale=0.090, seed=229
+Starting job 295/1420: scale=0.100, seed=229
+Starting job 296/1420: scale=0.112, seed=229
+Starting job 297/1420: scale=0.123, seed=229
+Starting job 298/1420: scale=0.135, seed=229
+Starting job 299/1420: scale=0.147, seed=229
+Starting job 300/1420: scale=0.158, seed=229
+Finished job 300/1420: scale=0.158, seed=229, took 0.49s | ETA 35.3 min
+Starting job 301/1420: scale=0.170, seed=229
+Starting job 302/1420: scale=0.182, seed=229
+Starting job 303/1420: scale=0.193, seed=229
+Starting job 304/1420: scale=0.205, seed=229
+Starting job 305/1420: scale=0.217, seed=229
+Starting job 306/1420: scale=0.228, seed=229
+Starting job 307/1420: scale=0.240, seed=229
+Starting job 308/1420: scale=0.252, seed=229
+Starting job 309/1420: scale=0.263, seed=229
+Starting job 310/1420: scale=0.275, seed=229
+Finished job 310/1420: scale=0.275, seed=229, took 0.53s | ETA 34.1 min
+Starting job 311/1420: scale=0.287, seed=229
+Starting job 312/1420: scale=0.298, seed=229
+Starting job 313/1420: scale=0.310, seed=229
+Starting job 314/1420: scale=0.322, seed=229
+Starting job 315/1420: scale=0.333, seed=229
+Starting job 316/1420: scale=0.345, seed=229
+Starting job 317/1420: scale=0.357, seed=229
+Starting job 318/1420: scale=0.368, seed=229
+Starting job 319/1420: scale=0.380, seed=229
+Starting job 320/1420: scale=0.392, seed=229
+Finished job 320/1420: scale=0.392, seed=229, took 0.52s | ETA 33.1 min
+Starting job 321/1420: scale=0.403, seed=229
+Starting job 322/1420: scale=0.415, seed=229
+Starting job 323/1420: scale=0.427, seed=229
+Starting job 324/1420: scale=0.438, seed=229
+Starting job 325/1420: scale=0.450, seed=229
+Starting job 326/1420: scale=0.462, seed=229
+Starting job 327/1420: scale=0.473, seed=229
+Starting job 328/1420: scale=0.485, seed=229
+Starting job 329/1420: scale=0.497, seed=229
+Starting job 330/1420: scale=0.508, seed=229
+Finished job 330/1420: scale=0.508, seed=229, took 0.50s | ETA 32.0 min
+Starting job 331/1420: scale=0.520, seed=229
+Starting job 332/1420: scale=0.532, seed=229
+Starting job 333/1420: scale=0.543, seed=229
+Starting job 334/1420: scale=0.555, seed=229
+Starting job 335/1420: scale=0.567, seed=229
+Starting job 336/1420: scale=0.578, seed=229
+Starting job 337/1420: scale=0.590, seed=229
+Starting job 338/1420: scale=0.602, seed=229
+Starting job 339/1420: scale=0.613, seed=229
+Starting job 340/1420: scale=0.625, seed=229
+Finished job 340/1420: scale=0.625, seed=229, took 0.53s | ETA 31.1 min
+Starting job 341/1420: scale=0.637, seed=229
+Starting job 342/1420: scale=0.648, seed=229
+Starting job 343/1420: scale=0.660, seed=229
+Starting job 344/1420: scale=0.672, seed=229
+Starting job 345/1420: scale=0.683, seed=229
+Starting job 346/1420: scale=0.695, seed=229
+Starting job 347/1420: scale=0.707, seed=229
+Starting job 348/1420: scale=0.718, seed=229
+Starting job 349/1420: scale=0.730, seed=229
+Starting job 350/1420: scale=0.742, seed=229
+Finished job 350/1420: scale=0.742, seed=229, took 0.55s | ETA 30.2 min
+Starting job 351/1420: scale=0.753, seed=229
+Starting job 352/1420: scale=0.765, seed=229
+Starting job 353/1420: scale=0.777, seed=229
+Starting job 354/1420: scale=0.788, seed=229
+Starting job 355/1420: scale=0.800, seed=229
+Starting job 356/1420: scale=0.000, seed=312
+Starting job 357/1420: scale=0.010, seed=312
+Starting job 358/1420: scale=0.020, seed=312
+Starting job 359/1420: scale=0.030, seed=312
+Starting job 360/1420: scale=0.040, seed=312
+Finished job 360/1420: scale=0.040, seed=312, took 3.60s | ETA 30.1 min
+Starting job 361/1420: scale=0.050, seed=312
+Starting job 362/1420: scale=0.060, seed=312
+Starting job 363/1420: scale=0.070, seed=312
+Starting job 364/1420: scale=0.080, seed=312
+Starting job 365/1420: scale=0.090, seed=312
+Starting job 366/1420: scale=0.100, seed=312
+Starting job 367/1420: scale=0.112, seed=312
+Starting job 368/1420: scale=0.123, seed=312
+Starting job 369/1420: scale=0.135, seed=312
+Starting job 370/1420: scale=0.147, seed=312
+Finished job 370/1420: scale=0.147, seed=312, took 2.49s | ETA 30.3 min
+Starting job 371/1420: scale=0.158, seed=312
+Starting job 372/1420: scale=0.170, seed=312
+Starting job 373/1420: scale=0.182, seed=312
+Starting job 374/1420: scale=0.193, seed=312
+Starting job 375/1420: scale=0.205, seed=312
+Starting job 376/1420: scale=0.217, seed=312
+Starting job 377/1420: scale=0.228, seed=312
+Starting job 378/1420: scale=0.240, seed=312
+Starting job 379/1420: scale=0.252, seed=312
+Starting job 380/1420: scale=0.263, seed=312
+Finished job 380/1420: scale=0.263, seed=312, took 2.48s | ETA 30.4 min
+Starting job 381/1420: scale=0.275, seed=312
+Starting job 382/1420: scale=0.287, seed=312
+Starting job 383/1420: scale=0.298, seed=312
+Starting job 384/1420: scale=0.310, seed=312
+Starting job 385/1420: scale=0.322, seed=312
+Starting job 386/1420: scale=0.333, seed=312
+Starting job 387/1420: scale=0.345, seed=312
+Starting job 388/1420: scale=0.357, seed=312
+Starting job 389/1420: scale=0.368, seed=312
+Starting job 390/1420: scale=0.380, seed=312
+Finished job 390/1420: scale=0.380, seed=312, took 2.58s | ETA 30.5 min
+Starting job 391/1420: scale=0.392, seed=312
+Starting job 392/1420: scale=0.403, seed=312
+Starting job 393/1420: scale=0.415, seed=312
+Starting job 394/1420: scale=0.427, seed=312
+Starting job 395/1420: scale=0.438, seed=312
+Starting job 396/1420: scale=0.450, seed=312
+Starting job 397/1420: scale=0.462, seed=312
+Starting job 398/1420: scale=0.473, seed=312
+Starting job 399/1420: scale=0.485, seed=312
+Starting job 400/1420: scale=0.497, seed=312
+Finished job 400/1420: scale=0.497, seed=312, took 2.05s | ETA 30.4 min
+Starting job 401/1420: scale=0.508, seed=312
+Starting job 402/1420: scale=0.520, seed=312
+Starting job 403/1420: scale=0.532, seed=312
+Starting job 404/1420: scale=0.543, seed=312
+Starting job 405/1420: scale=0.555, seed=312
+Starting job 406/1420: scale=0.567, seed=312
+Starting job 407/1420: scale=0.578, seed=312
+Starting job 408/1420: scale=0.590, seed=312
+Starting job 409/1420: scale=0.602, seed=312
+Starting job 410/1420: scale=0.613, seed=312
+Finished job 410/1420: scale=0.613, seed=312, took 0.71s | ETA 30.1 min
+Starting job 411/1420: scale=0.625, seed=312
+Finished job 411/1420: scale=0.625, seed=312, took 0.60s [blowup_event] | ETA 30.0 min
+Starting job 412/1420: scale=0.637, seed=312
+[safe_js -> nan] seed=312, scale=0.6366666666666667, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=312, scale=0.6366666666666667, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=312, scale=0.6366666666666667, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 412/1420: scale=0.637, seed=312, took 0.37s [blowup_event] | ETA 29.9 min
+Starting job 413/1420: scale=0.648, seed=312
+[safe_js -> nan] seed=312, scale=0.6483333333333333, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=312, scale=0.6483333333333333, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=312, scale=0.6483333333333333, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 413/1420: scale=0.648, seed=312, took 0.29s [blowup_event] | ETA 29.8 min
+Starting job 414/1420: scale=0.660, seed=312
+[safe_js -> nan] seed=312, scale=0.66, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=312, scale=0.66, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=312, scale=0.66, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 414/1420: scale=0.660, seed=312, took 0.30s [blowup_event] | ETA 29.7 min
+Starting job 415/1420: scale=0.672, seed=312
+[safe_js -> nan] seed=312, scale=0.6716666666666666, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=312, scale=0.6716666666666666, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=312, scale=0.6716666666666666, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 415/1420: scale=0.672, seed=312, took 0.22s [blowup_event] | ETA 29.6 min
+Starting job 416/1420: scale=0.683, seed=312
+[safe_js -> nan] seed=312, scale=0.6833333333333333, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=312, scale=0.6833333333333333, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=312, scale=0.6833333333333333, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 416/1420: scale=0.683, seed=312, took 0.20s [blowup_event] | ETA 29.5 min
+Starting job 417/1420: scale=0.695, seed=312
+[safe_js -> nan] seed=312, scale=0.695, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=312, scale=0.695, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=312, scale=0.695, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 417/1420: scale=0.695, seed=312, took 0.25s [blowup_event] | ETA 29.4 min
+Starting job 418/1420: scale=0.707, seed=312
+[safe_js -> nan] seed=312, scale=0.7066666666666667, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=312, scale=0.7066666666666667, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=312, scale=0.7066666666666667, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 418/1420: scale=0.707, seed=312, took 0.25s [blowup_event] | ETA 29.3 min
+Starting job 419/1420: scale=0.718, seed=312
+[safe_js -> nan] seed=312, scale=0.7183333333333334, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=312, scale=0.7183333333333334, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=312, scale=0.7183333333333334, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 419/1420: scale=0.718, seed=312, took 0.21s [blowup_event] | ETA 29.3 min
+Starting job 420/1420: scale=0.730, seed=312
+[safe_js -> nan] seed=312, scale=0.73, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=312, scale=0.73, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=312, scale=0.73, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 420/1420: scale=0.730, seed=312, took 0.25s [blowup_event] | ETA 29.2 min
+Starting job 421/1420: scale=0.742, seed=312
+[safe_js -> nan] seed=312, scale=0.7416666666666667, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=312, scale=0.7416666666666667, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=312, scale=0.7416666666666667, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 421/1420: scale=0.742, seed=312, took 0.24s [blowup_event] | ETA 29.1 min
+Starting job 422/1420: scale=0.753, seed=312
+[safe_js -> nan] seed=312, scale=0.7533333333333333, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=312, scale=0.7533333333333333, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=312, scale=0.7533333333333333, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 422/1420: scale=0.753, seed=312, took 0.27s [blowup_event] | ETA 29.0 min
+Starting job 423/1420: scale=0.765, seed=312
+[safe_js -> nan] seed=312, scale=0.765, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=312, scale=0.765, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=312, scale=0.765, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 423/1420: scale=0.765, seed=312, took 0.29s [blowup_event] | ETA 28.9 min
+Starting job 424/1420: scale=0.777, seed=312
+[safe_js -> nan] seed=312, scale=0.7766666666666667, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=312, scale=0.7766666666666667, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=312, scale=0.7766666666666667, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 424/1420: scale=0.777, seed=312, took 0.28s [blowup_event] | ETA 28.8 min
+Starting job 425/1420: scale=0.788, seed=312
+[safe_js -> nan] seed=312, scale=0.7883333333333333, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=312, scale=0.7883333333333333, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=312, scale=0.7883333333333333, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 425/1420: scale=0.788, seed=312, took 0.31s [blowup_event] | ETA 28.7 min
+Starting job 426/1420: scale=0.800, seed=312
+[safe_js -> nan] seed=312, scale=0.8, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=312, scale=0.8, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=312, scale=0.8, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 426/1420: scale=0.800, seed=312, took 0.24s [blowup_event] | ETA 28.6 min
+Starting job 427/1420: scale=0.000, seed=331
+Starting job 428/1420: scale=0.010, seed=331
+Starting job 429/1420: scale=0.020, seed=331
+Starting job 430/1420: scale=0.030, seed=331
+Finished job 430/1420: scale=0.030, seed=331, took 2.77s | ETA 28.7 min
+Starting job 431/1420: scale=0.040, seed=331
+Starting job 432/1420: scale=0.050, seed=331
+Starting job 433/1420: scale=0.060, seed=331
+Starting job 434/1420: scale=0.070, seed=331
+Starting job 435/1420: scale=0.080, seed=331
+Starting job 436/1420: scale=0.090, seed=331
+Starting job 437/1420: scale=0.100, seed=331
+Starting job 438/1420: scale=0.112, seed=331
+Starting job 439/1420: scale=0.123, seed=331
+Starting job 440/1420: scale=0.135, seed=331
+Finished job 440/1420: scale=0.135, seed=331, took 2.71s | ETA 28.7 min
+Starting job 441/1420: scale=0.147, seed=331
+Starting job 442/1420: scale=0.158, seed=331
+Starting job 443/1420: scale=0.170, seed=331
+Starting job 444/1420: scale=0.182, seed=331
+Starting job 445/1420: scale=0.193, seed=331
+Starting job 446/1420: scale=0.205, seed=331
+Starting job 447/1420: scale=0.217, seed=331
+Starting job 448/1420: scale=0.228, seed=331
+Starting job 449/1420: scale=0.240, seed=331
+Starting job 450/1420: scale=0.252, seed=331
+Finished job 450/1420: scale=0.252, seed=331, took 1.04s | ETA 28.5 min
+Starting job 451/1420: scale=0.263, seed=331
+Starting job 452/1420: scale=0.275, seed=331
+Starting job 453/1420: scale=0.287, seed=331
+Starting job 454/1420: scale=0.298, seed=331
+Starting job 455/1420: scale=0.310, seed=331
+Starting job 456/1420: scale=0.322, seed=331
+Starting job 457/1420: scale=0.333, seed=331
+Starting job 458/1420: scale=0.345, seed=331
+Starting job 459/1420: scale=0.357, seed=331
+Starting job 460/1420: scale=0.368, seed=331
+Finished job 460/1420: scale=0.368, seed=331, took 0.62s | ETA 27.9 min
+Starting job 461/1420: scale=0.380, seed=331
+Starting job 462/1420: scale=0.392, seed=331
+Starting job 463/1420: scale=0.403, seed=331
+Starting job 464/1420: scale=0.415, seed=331
+Starting job 465/1420: scale=0.427, seed=331
+Starting job 466/1420: scale=0.438, seed=331
+Starting job 467/1420: scale=0.450, seed=331
+Starting job 468/1420: scale=0.462, seed=331
+Starting job 469/1420: scale=0.473, seed=331
+Starting job 470/1420: scale=0.485, seed=331
+Finished job 470/1420: scale=0.485, seed=331, took 0.54s | ETA 27.2 min
+Starting job 471/1420: scale=0.497, seed=331
+Starting job 472/1420: scale=0.508, seed=331
+Starting job 473/1420: scale=0.520, seed=331
+Starting job 474/1420: scale=0.532, seed=331
+Starting job 475/1420: scale=0.543, seed=331
+Starting job 476/1420: scale=0.555, seed=331
+Starting job 477/1420: scale=0.567, seed=331
+Starting job 478/1420: scale=0.578, seed=331
+Starting job 479/1420: scale=0.590, seed=331
+Starting job 480/1420: scale=0.602, seed=331
+Finished job 480/1420: scale=0.602, seed=331, took 0.55s | ETA 26.5 min
+Starting job 481/1420: scale=0.613, seed=331
+Starting job 482/1420: scale=0.625, seed=331
+Starting job 483/1420: scale=0.637, seed=331
+Starting job 484/1420: scale=0.648, seed=331
+Starting job 485/1420: scale=0.660, seed=331
+Starting job 486/1420: scale=0.672, seed=331
+Starting job 487/1420: scale=0.683, seed=331
+Starting job 488/1420: scale=0.695, seed=331
+Starting job 489/1420: scale=0.707, seed=331
+Starting job 490/1420: scale=0.718, seed=331
+Finished job 490/1420: scale=0.718, seed=331, took 0.53s | ETA 25.9 min
+Starting job 491/1420: scale=0.730, seed=331
+Starting job 492/1420: scale=0.742, seed=331
+Starting job 493/1420: scale=0.753, seed=331
+Starting job 494/1420: scale=0.765, seed=331
+Starting job 495/1420: scale=0.777, seed=331
+Starting job 496/1420: scale=0.788, seed=331
+Starting job 497/1420: scale=0.800, seed=331
+Starting job 498/1420: scale=0.000, seed=388
+Starting job 499/1420: scale=0.010, seed=388
+Starting job 500/1420: scale=0.020, seed=388
+Finished job 500/1420: scale=0.020, seed=388, took 2.73s | ETA 25.5 min
+Starting job 501/1420: scale=0.030, seed=388
+Starting job 502/1420: scale=0.040, seed=388
+Starting job 503/1420: scale=0.050, seed=388
+Starting job 504/1420: scale=0.060, seed=388
+Starting job 505/1420: scale=0.070, seed=388
+Starting job 506/1420: scale=0.080, seed=388
+Starting job 507/1420: scale=0.090, seed=388
+Starting job 508/1420: scale=0.100, seed=388
+Starting job 509/1420: scale=0.112, seed=388
+Starting job 510/1420: scale=0.123, seed=388
+Finished job 510/1420: scale=0.123, seed=388, took 2.94s | ETA 25.5 min
+Starting job 511/1420: scale=0.135, seed=388
+Starting job 512/1420: scale=0.147, seed=388
+Starting job 513/1420: scale=0.158, seed=388
+Starting job 514/1420: scale=0.170, seed=388
+Starting job 515/1420: scale=0.182, seed=388
+Starting job 516/1420: scale=0.193, seed=388
+Starting job 517/1420: scale=0.205, seed=388
+Starting job 518/1420: scale=0.217, seed=388
+Starting job 519/1420: scale=0.228, seed=388
+Starting job 520/1420: scale=0.240, seed=388
+Finished job 520/1420: scale=0.240, seed=388, took 3.24s | ETA 25.7 min
+Starting job 521/1420: scale=0.252, seed=388
+Starting job 522/1420: scale=0.263, seed=388
+Starting job 523/1420: scale=0.275, seed=388
+Starting job 524/1420: scale=0.287, seed=388
+Starting job 525/1420: scale=0.298, seed=388
+Starting job 526/1420: scale=0.310, seed=388
+Starting job 527/1420: scale=0.322, seed=388
+Starting job 528/1420: scale=0.333, seed=388
+Starting job 529/1420: scale=0.345, seed=388
+Starting job 530/1420: scale=0.357, seed=388
+Finished job 530/1420: scale=0.357, seed=388, took 3.55s | ETA 25.9 min
+Starting job 531/1420: scale=0.368, seed=388
+Starting job 532/1420: scale=0.380, seed=388
+Starting job 533/1420: scale=0.392, seed=388
+Starting job 534/1420: scale=0.403, seed=388
+Starting job 535/1420: scale=0.415, seed=388
+Starting job 536/1420: scale=0.427, seed=388
+Starting job 537/1420: scale=0.438, seed=388
+Starting job 538/1420: scale=0.450, seed=388
+Starting job 539/1420: scale=0.462, seed=388
+Starting job 540/1420: scale=0.473, seed=388
+Finished job 540/1420: scale=0.473, seed=388, took 4.30s | ETA 26.2 min
+Starting job 541/1420: scale=0.485, seed=388
+Starting job 542/1420: scale=0.497, seed=388
+Starting job 543/1420: scale=0.508, seed=388
+Starting job 544/1420: scale=0.520, seed=388
+Starting job 545/1420: scale=0.532, seed=388
+Starting job 546/1420: scale=0.543, seed=388
+Starting job 547/1420: scale=0.555, seed=388
+Starting job 548/1420: scale=0.567, seed=388
+Starting job 549/1420: scale=0.578, seed=388
+Starting job 550/1420: scale=0.590, seed=388
+Finished job 550/1420: scale=0.590, seed=388, took 4.88s | ETA 26.6 min
+Starting job 551/1420: scale=0.602, seed=388
+Starting job 552/1420: scale=0.613, seed=388
+Starting job 553/1420: scale=0.625, seed=388
+Starting job 554/1420: scale=0.637, seed=388
+Starting job 555/1420: scale=0.648, seed=388
+Starting job 556/1420: scale=0.660, seed=388
+Starting job 557/1420: scale=0.672, seed=388
+Starting job 558/1420: scale=0.683, seed=388
+Starting job 559/1420: scale=0.695, seed=388
+Starting job 560/1420: scale=0.707, seed=388
+Finished job 560/1420: scale=0.707, seed=388, took 5.62s | ETA 27.2 min
+Starting job 561/1420: scale=0.718, seed=388
+Starting job 562/1420: scale=0.730, seed=388
+Starting job 563/1420: scale=0.742, seed=388
+Starting job 564/1420: scale=0.753, seed=388
+Starting job 565/1420: scale=0.765, seed=388
+Starting job 566/1420: scale=0.777, seed=388
+Starting job 567/1420: scale=0.788, seed=388
+Starting job 568/1420: scale=0.800, seed=388
+Starting job 569/1420: scale=0.000, seed=564
+Starting job 570/1420: scale=0.010, seed=564
+Finished job 570/1420: scale=0.010, seed=564, took 2.91s | ETA 27.3 min
+Starting job 571/1420: scale=0.020, seed=564
+Starting job 572/1420: scale=0.030, seed=564
+Starting job 573/1420: scale=0.040, seed=564
+Starting job 574/1420: scale=0.050, seed=564
+Starting job 575/1420: scale=0.060, seed=564
+Starting job 576/1420: scale=0.070, seed=564
+Starting job 577/1420: scale=0.080, seed=564
+Starting job 578/1420: scale=0.090, seed=564
+Starting job 579/1420: scale=0.100, seed=564
+Starting job 580/1420: scale=0.112, seed=564
+Finished job 580/1420: scale=0.112, seed=564, took 2.30s | ETA 27.2 min
+Starting job 581/1420: scale=0.123, seed=564
+Starting job 582/1420: scale=0.135, seed=564
+Starting job 583/1420: scale=0.147, seed=564
+Starting job 584/1420: scale=0.158, seed=564
+Starting job 585/1420: scale=0.170, seed=564
+Starting job 586/1420: scale=0.182, seed=564
+Starting job 587/1420: scale=0.193, seed=564
+Starting job 588/1420: scale=0.205, seed=564
+Starting job 589/1420: scale=0.217, seed=564
+Starting job 590/1420: scale=0.228, seed=564
+Finished job 590/1420: scale=0.228, seed=564, took 2.49s | ETA 27.1 min
+Starting job 591/1420: scale=0.240, seed=564
+Starting job 592/1420: scale=0.252, seed=564
+Starting job 593/1420: scale=0.263, seed=564
+Starting job 594/1420: scale=0.275, seed=564
+Starting job 595/1420: scale=0.287, seed=564
+Starting job 596/1420: scale=0.298, seed=564
+Starting job 597/1420: scale=0.310, seed=564
+Starting job 598/1420: scale=0.322, seed=564
+Starting job 599/1420: scale=0.333, seed=564
+Starting job 600/1420: scale=0.345, seed=564
+Finished job 600/1420: scale=0.345, seed=564, took 2.88s | ETA 26.9 min
+Starting job 601/1420: scale=0.357, seed=564
+Starting job 602/1420: scale=0.368, seed=564
+Starting job 603/1420: scale=0.380, seed=564
+Starting job 604/1420: scale=0.392, seed=564
+Starting job 605/1420: scale=0.403, seed=564
+Starting job 606/1420: scale=0.415, seed=564
+Starting job 607/1420: scale=0.427, seed=564
+Starting job 608/1420: scale=0.438, seed=564
+Starting job 609/1420: scale=0.450, seed=564
+Starting job 610/1420: scale=0.462, seed=564
+Finished job 610/1420: scale=0.462, seed=564, took 3.17s | ETA 26.8 min
+Starting job 611/1420: scale=0.473, seed=564
+Starting job 612/1420: scale=0.485, seed=564
+Starting job 613/1420: scale=0.497, seed=564
+Starting job 614/1420: scale=0.508, seed=564
+Starting job 615/1420: scale=0.520, seed=564
+Starting job 616/1420: scale=0.532, seed=564
+Starting job 617/1420: scale=0.543, seed=564
+Starting job 618/1420: scale=0.555, seed=564
+Starting job 619/1420: scale=0.567, seed=564
+Starting job 620/1420: scale=0.578, seed=564
+Finished job 620/1420: scale=0.578, seed=564, took 3.42s | ETA 26.8 min
+Starting job 621/1420: scale=0.590, seed=564
+Starting job 622/1420: scale=0.602, seed=564
+Starting job 623/1420: scale=0.613, seed=564
+Starting job 624/1420: scale=0.625, seed=564
+Starting job 625/1420: scale=0.637, seed=564
+Starting job 626/1420: scale=0.648, seed=564
+Starting job 627/1420: scale=0.660, seed=564
+Starting job 628/1420: scale=0.672, seed=564
+Starting job 629/1420: scale=0.683, seed=564
+Starting job 630/1420: scale=0.695, seed=564
+Finished job 630/1420: scale=0.695, seed=564, took 3.74s | ETA 26.8 min
+Starting job 631/1420: scale=0.707, seed=564
+Starting job 632/1420: scale=0.718, seed=564
+Starting job 633/1420: scale=0.730, seed=564
+Starting job 634/1420: scale=0.742, seed=564
+Starting job 635/1420: scale=0.753, seed=564
+Starting job 636/1420: scale=0.765, seed=564
+Starting job 637/1420: scale=0.777, seed=564
+Starting job 638/1420: scale=0.788, seed=564
+Starting job 639/1420: scale=0.800, seed=564
+Starting job 640/1420: scale=0.000, seed=595
+Finished job 640/1420: scale=0.000, seed=595, took 2.16s | ETA 26.8 min
+Starting job 641/1420: scale=0.010, seed=595
+Starting job 642/1420: scale=0.020, seed=595
+Starting job 643/1420: scale=0.030, seed=595
+Starting job 644/1420: scale=0.040, seed=595
+Starting job 645/1420: scale=0.050, seed=595
+Starting job 646/1420: scale=0.060, seed=595
+Starting job 647/1420: scale=0.070, seed=595
+Starting job 648/1420: scale=0.080, seed=595
+Starting job 649/1420: scale=0.090, seed=595
+Starting job 650/1420: scale=0.100, seed=595
+Finished job 650/1420: scale=0.100, seed=595, took 0.77s | ETA 26.4 min
+Starting job 651/1420: scale=0.112, seed=595
+Starting job 652/1420: scale=0.123, seed=595
+Starting job 653/1420: scale=0.135, seed=595
+Starting job 654/1420: scale=0.147, seed=595
+Starting job 655/1420: scale=0.158, seed=595
+Starting job 656/1420: scale=0.170, seed=595
+Starting job 657/1420: scale=0.182, seed=595
+Starting job 658/1420: scale=0.193, seed=595
+Starting job 659/1420: scale=0.205, seed=595
+Starting job 660/1420: scale=0.217, seed=595
+Finished job 660/1420: scale=0.217, seed=595, took 0.33s | ETA 25.8 min
+Starting job 661/1420: scale=0.228, seed=595
+Starting job 662/1420: scale=0.240, seed=595
+Starting job 663/1420: scale=0.252, seed=595
+Starting job 664/1420: scale=0.263, seed=595
+Starting job 665/1420: scale=0.275, seed=595
+Starting job 666/1420: scale=0.287, seed=595
+Starting job 667/1420: scale=0.298, seed=595
+Starting job 668/1420: scale=0.310, seed=595
+Starting job 669/1420: scale=0.322, seed=595
+Starting job 670/1420: scale=0.333, seed=595
+Finished job 670/1420: scale=0.333, seed=595, took 0.30s | ETA 25.1 min
+Starting job 671/1420: scale=0.345, seed=595
+Starting job 672/1420: scale=0.357, seed=595
+Starting job 673/1420: scale=0.368, seed=595
+Starting job 674/1420: scale=0.380, seed=595
+Starting job 675/1420: scale=0.392, seed=595
+Starting job 676/1420: scale=0.403, seed=595
+Starting job 677/1420: scale=0.415, seed=595
+Starting job 678/1420: scale=0.427, seed=595
+Starting job 679/1420: scale=0.438, seed=595
+Starting job 680/1420: scale=0.450, seed=595
+Finished job 680/1420: scale=0.450, seed=595, took 0.31s | ETA 24.5 min
+Starting job 681/1420: scale=0.462, seed=595
+Starting job 682/1420: scale=0.473, seed=595
+Starting job 683/1420: scale=0.485, seed=595
+Starting job 684/1420: scale=0.497, seed=595
+Starting job 685/1420: scale=0.508, seed=595
+Starting job 686/1420: scale=0.520, seed=595
+Starting job 687/1420: scale=0.532, seed=595
+Starting job 688/1420: scale=0.543, seed=595
+Starting job 689/1420: scale=0.555, seed=595
+Starting job 690/1420: scale=0.567, seed=595
+Finished job 690/1420: scale=0.567, seed=595, took 0.30s | ETA 23.9 min
+Starting job 691/1420: scale=0.578, seed=595
+Starting job 692/1420: scale=0.590, seed=595
+Starting job 693/1420: scale=0.602, seed=595
+Starting job 694/1420: scale=0.613, seed=595
+Starting job 695/1420: scale=0.625, seed=595
+Starting job 696/1420: scale=0.637, seed=595
+Starting job 697/1420: scale=0.648, seed=595
+Starting job 698/1420: scale=0.660, seed=595
+Starting job 699/1420: scale=0.672, seed=595
+Starting job 700/1420: scale=0.683, seed=595
+Finished job 700/1420: scale=0.683, seed=595, took 0.30s | ETA 23.2 min
+Starting job 701/1420: scale=0.695, seed=595
+Starting job 702/1420: scale=0.707, seed=595
+Starting job 703/1420: scale=0.718, seed=595
+Starting job 704/1420: scale=0.730, seed=595
+Starting job 705/1420: scale=0.742, seed=595
+Starting job 706/1420: scale=0.753, seed=595
+Starting job 707/1420: scale=0.765, seed=595
+Starting job 708/1420: scale=0.777, seed=595
+Starting job 709/1420: scale=0.788, seed=595
+Starting job 710/1420: scale=0.800, seed=595
+Finished job 710/1420: scale=0.800, seed=595, took 0.35s | ETA 22.6 min
+Starting job 711/1420: scale=0.000, seed=613
+Starting job 712/1420: scale=0.010, seed=613
+Starting job 713/1420: scale=0.020, seed=613
+Starting job 714/1420: scale=0.030, seed=613
+Starting job 715/1420: scale=0.040, seed=613
+Starting job 716/1420: scale=0.050, seed=613
+Starting job 717/1420: scale=0.060, seed=613
+Starting job 718/1420: scale=0.070, seed=613
+Starting job 719/1420: scale=0.080, seed=613
+Starting job 720/1420: scale=0.090, seed=613
+Finished job 720/1420: scale=0.090, seed=613, took 2.16s | ETA 22.4 min
+Starting job 721/1420: scale=0.100, seed=613
+Starting job 722/1420: scale=0.112, seed=613
+Starting job 723/1420: scale=0.123, seed=613
+Starting job 724/1420: scale=0.135, seed=613
+Starting job 725/1420: scale=0.147, seed=613
+Starting job 726/1420: scale=0.158, seed=613
+Starting job 727/1420: scale=0.170, seed=613
+Starting job 728/1420: scale=0.182, seed=613
+Starting job 729/1420: scale=0.193, seed=613
+Starting job 730/1420: scale=0.205, seed=613
+Finished job 730/1420: scale=0.205, seed=613, took 2.39s | ETA 22.1 min
+Starting job 731/1420: scale=0.217, seed=613
+Starting job 732/1420: scale=0.228, seed=613
+Starting job 733/1420: scale=0.240, seed=613
+Starting job 734/1420: scale=0.252, seed=613
+Starting job 735/1420: scale=0.263, seed=613
+Starting job 736/1420: scale=0.275, seed=613
+Starting job 737/1420: scale=0.287, seed=613
+Starting job 738/1420: scale=0.298, seed=613
+Starting job 739/1420: scale=0.310, seed=613
+Starting job 740/1420: scale=0.322, seed=613
+Finished job 740/1420: scale=0.322, seed=613, took 2.61s | ETA 21.9 min
+Starting job 741/1420: scale=0.333, seed=613
+Starting job 742/1420: scale=0.345, seed=613
+Starting job 743/1420: scale=0.357, seed=613
+Starting job 744/1420: scale=0.368, seed=613
+Starting job 745/1420: scale=0.380, seed=613
+Starting job 746/1420: scale=0.392, seed=613
+Starting job 747/1420: scale=0.403, seed=613
+Starting job 748/1420: scale=0.415, seed=613
+Starting job 749/1420: scale=0.427, seed=613
+Starting job 750/1420: scale=0.438, seed=613
+Finished job 750/1420: scale=0.438, seed=613, took 2.66s | ETA 21.7 min
+Starting job 751/1420: scale=0.450, seed=613
+Starting job 752/1420: scale=0.462, seed=613
+Starting job 753/1420: scale=0.473, seed=613
+Starting job 754/1420: scale=0.485, seed=613
+Starting job 755/1420: scale=0.497, seed=613
+Starting job 756/1420: scale=0.508, seed=613
+Starting job 757/1420: scale=0.520, seed=613
+Starting job 758/1420: scale=0.532, seed=613
+Starting job 759/1420: scale=0.543, seed=613
+Starting job 760/1420: scale=0.555, seed=613
+Finished job 760/1420: scale=0.555, seed=613, took 2.79s | ETA 21.5 min
+Starting job 761/1420: scale=0.567, seed=613
+Starting job 762/1420: scale=0.578, seed=613
+Starting job 763/1420: scale=0.590, seed=613
+Starting job 764/1420: scale=0.602, seed=613
+Starting job 765/1420: scale=0.613, seed=613
+Starting job 766/1420: scale=0.625, seed=613
+Starting job 767/1420: scale=0.637, seed=613
+Starting job 768/1420: scale=0.648, seed=613
+Starting job 769/1420: scale=0.660, seed=613
+Starting job 770/1420: scale=0.672, seed=613
+Finished job 770/1420: scale=0.672, seed=613, took 4.01s | ETA 21.6 min
+Starting job 771/1420: scale=0.683, seed=613
+Starting job 772/1420: scale=0.695, seed=613
+Starting job 773/1420: scale=0.707, seed=613
+Starting job 774/1420: scale=0.718, seed=613
+Starting job 775/1420: scale=0.730, seed=613
+Starting job 776/1420: scale=0.742, seed=613
+Starting job 777/1420: scale=0.753, seed=613
+Starting job 778/1420: scale=0.765, seed=613
+Starting job 779/1420: scale=0.777, seed=613
+Starting job 780/1420: scale=0.788, seed=613
+Finished job 780/1420: scale=0.788, seed=613, took 3.38s | ETA 21.5 min
+Starting job 781/1420: scale=0.800, seed=613
+Starting job 782/1420: scale=0.000, seed=635
+Starting job 783/1420: scale=0.010, seed=635
+Starting job 784/1420: scale=0.020, seed=635
+Starting job 785/1420: scale=0.030, seed=635
+Starting job 786/1420: scale=0.040, seed=635
+Starting job 787/1420: scale=0.050, seed=635
+Starting job 788/1420: scale=0.060, seed=635
+Starting job 789/1420: scale=0.070, seed=635
+Starting job 790/1420: scale=0.080, seed=635
+Finished job 790/1420: scale=0.080, seed=635, took 2.74s | ETA 21.2 min
+Starting job 791/1420: scale=0.090, seed=635
+Starting job 792/1420: scale=0.100, seed=635
+Starting job 793/1420: scale=0.112, seed=635
+Starting job 794/1420: scale=0.123, seed=635
+Starting job 795/1420: scale=0.135, seed=635
+Starting job 796/1420: scale=0.147, seed=635
+Starting job 797/1420: scale=0.158, seed=635
+Starting job 798/1420: scale=0.170, seed=635
+Starting job 799/1420: scale=0.182, seed=635
+Starting job 800/1420: scale=0.193, seed=635
+Finished job 800/1420: scale=0.193, seed=635, took 2.41s | ETA 20.9 min
+Starting job 801/1420: scale=0.205, seed=635
+Starting job 802/1420: scale=0.217, seed=635
+Starting job 803/1420: scale=0.228, seed=635
+Starting job 804/1420: scale=0.240, seed=635
+Starting job 805/1420: scale=0.252, seed=635
+Starting job 806/1420: scale=0.263, seed=635
+Starting job 807/1420: scale=0.275, seed=635
+Starting job 808/1420: scale=0.287, seed=635
+Starting job 809/1420: scale=0.298, seed=635
+Starting job 810/1420: scale=0.310, seed=635
+Finished job 810/1420: scale=0.310, seed=635, took 2.61s | ETA 20.7 min
+Starting job 811/1420: scale=0.322, seed=635
+Starting job 812/1420: scale=0.333, seed=635
+Starting job 813/1420: scale=0.345, seed=635
+Starting job 814/1420: scale=0.357, seed=635
+Starting job 815/1420: scale=0.368, seed=635
+Starting job 816/1420: scale=0.380, seed=635
+Starting job 817/1420: scale=0.392, seed=635
+Starting job 818/1420: scale=0.403, seed=635
+Starting job 819/1420: scale=0.415, seed=635
+Starting job 820/1420: scale=0.427, seed=635
+Finished job 820/1420: scale=0.427, seed=635, took 5.94s | ETA 20.5 min
+Starting job 821/1420: scale=0.438, seed=635
+Starting job 822/1420: scale=0.450, seed=635
+Starting job 823/1420: scale=0.462, seed=635
+Starting job 824/1420: scale=0.473, seed=635
+Starting job 825/1420: scale=0.485, seed=635
+Starting job 826/1420: scale=0.497, seed=635
+Starting job 827/1420: scale=0.508, seed=635
+Starting job 828/1420: scale=0.520, seed=635
+Starting job 829/1420: scale=0.532, seed=635
+Starting job 830/1420: scale=0.543, seed=635
+Finished job 830/1420: scale=0.543, seed=635, took 3.95s | ETA 20.4 min
+Starting job 831/1420: scale=0.555, seed=635
+Starting job 832/1420: scale=0.567, seed=635
+Starting job 833/1420: scale=0.578, seed=635
+Starting job 834/1420: scale=0.590, seed=635
+Starting job 835/1420: scale=0.602, seed=635
+Starting job 836/1420: scale=0.613, seed=635
+Starting job 837/1420: scale=0.625, seed=635
+Starting job 838/1420: scale=0.637, seed=635
+Starting job 839/1420: scale=0.648, seed=635
+Starting job 840/1420: scale=0.660, seed=635
+Finished job 840/1420: scale=0.660, seed=635, took 4.26s | ETA 20.3 min
+Starting job 841/1420: scale=0.672, seed=635
+Starting job 842/1420: scale=0.683, seed=635
+Starting job 843/1420: scale=0.695, seed=635
+Starting job 844/1420: scale=0.707, seed=635
+Starting job 845/1420: scale=0.718, seed=635
+Starting job 846/1420: scale=0.730, seed=635
+Starting job 847/1420: scale=0.742, seed=635
+Starting job 848/1420: scale=0.753, seed=635
+Starting job 849/1420: scale=0.765, seed=635
+Starting job 850/1420: scale=0.777, seed=635
+Finished job 850/1420: scale=0.777, seed=635, took 4.40s | ETA 20.1 min
+Starting job 851/1420: scale=0.788, seed=635
+Starting job 852/1420: scale=0.800, seed=635
+Starting job 853/1420: scale=0.000, seed=669
+Starting job 854/1420: scale=0.010, seed=669
+Starting job 855/1420: scale=0.020, seed=669
+Starting job 856/1420: scale=0.030, seed=669
+Starting job 857/1420: scale=0.040, seed=669
+Starting job 858/1420: scale=0.050, seed=669
+Starting job 859/1420: scale=0.060, seed=669
+Starting job 860/1420: scale=0.070, seed=669
+Finished job 860/1420: scale=0.070, seed=669, took 2.93s | ETA 19.9 min
+Starting job 861/1420: scale=0.080, seed=669
+Starting job 862/1420: scale=0.090, seed=669
+Starting job 863/1420: scale=0.100, seed=669
+Starting job 864/1420: scale=0.112, seed=669
+Starting job 865/1420: scale=0.123, seed=669
+Starting job 866/1420: scale=0.135, seed=669
+Starting job 867/1420: scale=0.147, seed=669
+Starting job 868/1420: scale=0.158, seed=669
+Starting job 869/1420: scale=0.170, seed=669
+Starting job 870/1420: scale=0.182, seed=669
+Finished job 870/1420: scale=0.182, seed=669, took 3.51s | ETA 19.7 min
+Starting job 871/1420: scale=0.193, seed=669
+Starting job 872/1420: scale=0.205, seed=669
+Starting job 873/1420: scale=0.217, seed=669
+Starting job 874/1420: scale=0.228, seed=669
+Starting job 875/1420: scale=0.240, seed=669
+Starting job 876/1420: scale=0.252, seed=669
+Starting job 877/1420: scale=0.263, seed=669
+Starting job 878/1420: scale=0.275, seed=669
+Starting job 879/1420: scale=0.287, seed=669
+Starting job 880/1420: scale=0.298, seed=669
+Finished job 880/1420: scale=0.298, seed=669, took 0.53s | ETA 19.2 min
+Starting job 881/1420: scale=0.310, seed=669
+Starting job 882/1420: scale=0.322, seed=669
+Starting job 883/1420: scale=0.333, seed=669
+Starting job 884/1420: scale=0.345, seed=669
+Starting job 885/1420: scale=0.357, seed=669
+Starting job 886/1420: scale=0.368, seed=669
+Starting job 887/1420: scale=0.380, seed=669
+Starting job 888/1420: scale=0.392, seed=669
+Starting job 889/1420: scale=0.403, seed=669
+Starting job 890/1420: scale=0.415, seed=669
+Finished job 890/1420: scale=0.415, seed=669, took 0.44s | ETA 18.7 min
+Starting job 891/1420: scale=0.427, seed=669
+Starting job 892/1420: scale=0.438, seed=669
+Starting job 893/1420: scale=0.450, seed=669
+Starting job 894/1420: scale=0.462, seed=669
+Starting job 895/1420: scale=0.473, seed=669
+Starting job 896/1420: scale=0.485, seed=669
+Starting job 897/1420: scale=0.497, seed=669
+Starting job 898/1420: scale=0.508, seed=669
+Starting job 899/1420: scale=0.520, seed=669
+Starting job 900/1420: scale=0.532, seed=669
+Finished job 900/1420: scale=0.532, seed=669, took 0.60s | ETA 18.2 min
+Starting job 901/1420: scale=0.543, seed=669
+Starting job 902/1420: scale=0.555, seed=669
+Starting job 903/1420: scale=0.567, seed=669
+Starting job 904/1420: scale=0.578, seed=669
+Starting job 905/1420: scale=0.590, seed=669
+Starting job 906/1420: scale=0.602, seed=669
+Starting job 907/1420: scale=0.613, seed=669
+Starting job 908/1420: scale=0.625, seed=669
+Starting job 909/1420: scale=0.637, seed=669
+Starting job 910/1420: scale=0.648, seed=669
+Finished job 910/1420: scale=0.648, seed=669, took 1.27s | ETA 17.7 min
+Starting job 911/1420: scale=0.660, seed=669
+Starting job 912/1420: scale=0.672, seed=669
+Starting job 913/1420: scale=0.683, seed=669
+Starting job 914/1420: scale=0.695, seed=669
+[safe_js -> nan] seed=669, scale=0.695, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=669, scale=0.695, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=669, scale=0.695, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 914/1420: scale=0.695, seed=669, took 3.52s [blowup_event] | ETA 17.6 min
+Starting job 915/1420: scale=0.707, seed=669
+[safe_js -> nan] seed=669, scale=0.7066666666666667, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=669, scale=0.7066666666666667, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=669, scale=0.7066666666666667, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 915/1420: scale=0.707, seed=669, took 1.15s [blowup_event] | ETA 17.5 min
+Starting job 916/1420: scale=0.718, seed=669
+[safe_js -> nan] seed=669, scale=0.7183333333333334, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=669, scale=0.7183333333333334, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=669, scale=0.7183333333333334, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 916/1420: scale=0.718, seed=669, took 0.77s [blowup_event] | ETA 17.5 min
+Starting job 917/1420: scale=0.730, seed=669
+[safe_js -> nan] seed=669, scale=0.73, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=669, scale=0.73, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=669, scale=0.73, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 917/1420: scale=0.730, seed=669, took 0.56s [blowup_event] | ETA 17.4 min
+Starting job 918/1420: scale=0.742, seed=669
+[safe_js -> nan] seed=669, scale=0.7416666666666667, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=669, scale=0.7416666666666667, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=669, scale=0.7416666666666667, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 918/1420: scale=0.742, seed=669, took 0.50s [blowup_event] | ETA 17.4 min
+Starting job 919/1420: scale=0.753, seed=669
+[safe_js -> nan] seed=669, scale=0.7533333333333333, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=669, scale=0.7533333333333333, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=669, scale=0.7533333333333333, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 919/1420: scale=0.753, seed=669, took 0.49s [blowup_event] | ETA 17.3 min
+Starting job 920/1420: scale=0.765, seed=669
+[safe_js -> nan] seed=669, scale=0.765, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=669, scale=0.765, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=669, scale=0.765, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 920/1420: scale=0.765, seed=669, took 0.47s [blowup_event] | ETA 17.3 min
+Starting job 921/1420: scale=0.777, seed=669
+[safe_js -> nan] seed=669, scale=0.7766666666666667, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=669, scale=0.7766666666666667, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=669, scale=0.7766666666666667, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 921/1420: scale=0.777, seed=669, took 0.53s [blowup_event] | ETA 17.2 min
+Starting job 922/1420: scale=0.788, seed=669
+[safe_js -> nan] seed=669, scale=0.7883333333333333, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=669, scale=0.7883333333333333, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=669, scale=0.7883333333333333, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 922/1420: scale=0.788, seed=669, took 0.52s [blowup_event] | ETA 17.2 min
+Starting job 923/1420: scale=0.800, seed=669
+[safe_js -> nan] seed=669, scale=0.8, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=669, scale=0.8, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=669, scale=0.8, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 923/1420: scale=0.800, seed=669, took 0.48s [blowup_event] | ETA 17.1 min
+Starting job 924/1420: scale=0.000, seed=672
+Starting job 925/1420: scale=0.010, seed=672
+Starting job 926/1420: scale=0.020, seed=672
+Starting job 927/1420: scale=0.030, seed=672
+Starting job 928/1420: scale=0.040, seed=672
+Starting job 929/1420: scale=0.050, seed=672
+Starting job 930/1420: scale=0.060, seed=672
+Finished job 930/1420: scale=0.060, seed=672, took 2.68s | ETA 17.0 min
+Starting job 931/1420: scale=0.070, seed=672
+Starting job 932/1420: scale=0.080, seed=672
+Starting job 933/1420: scale=0.090, seed=672
+Starting job 934/1420: scale=0.100, seed=672
+Starting job 935/1420: scale=0.112, seed=672
+Starting job 936/1420: scale=0.123, seed=672
+Starting job 937/1420: scale=0.135, seed=672
+Starting job 938/1420: scale=0.147, seed=672
+Starting job 939/1420: scale=0.158, seed=672
+Starting job 940/1420: scale=0.170, seed=672
+Finished job 940/1420: scale=0.170, seed=672, took 2.55s | ETA 16.7 min
+Starting job 941/1420: scale=0.182, seed=672
+Starting job 942/1420: scale=0.193, seed=672
+Starting job 943/1420: scale=0.205, seed=672
+Starting job 944/1420: scale=0.217, seed=672
+Starting job 945/1420: scale=0.228, seed=672
+Starting job 946/1420: scale=0.240, seed=672
+Starting job 947/1420: scale=0.252, seed=672
+Starting job 948/1420: scale=0.263, seed=672
+Starting job 949/1420: scale=0.275, seed=672
+Starting job 950/1420: scale=0.287, seed=672
+Finished job 950/1420: scale=0.287, seed=672, took 2.72s | ETA 16.4 min
+Starting job 951/1420: scale=0.298, seed=672
+Starting job 952/1420: scale=0.310, seed=672
+Starting job 953/1420: scale=0.322, seed=672
+Starting job 954/1420: scale=0.333, seed=672
+Starting job 955/1420: scale=0.345, seed=672
+Starting job 956/1420: scale=0.357, seed=672
+Starting job 957/1420: scale=0.368, seed=672
+Starting job 958/1420: scale=0.380, seed=672
+Starting job 959/1420: scale=0.392, seed=672
+Starting job 960/1420: scale=0.403, seed=672
+Finished job 960/1420: scale=0.403, seed=672, took 2.30s | ETA 16.0 min
+Starting job 961/1420: scale=0.415, seed=672
+Starting job 962/1420: scale=0.427, seed=672
+Starting job 963/1420: scale=0.438, seed=672
+Starting job 964/1420: scale=0.450, seed=672
+Starting job 965/1420: scale=0.462, seed=672
+Starting job 966/1420: scale=0.473, seed=672
+Starting job 967/1420: scale=0.485, seed=672
+Starting job 968/1420: scale=0.497, seed=672
+[safe_js -> nan] seed=672, scale=0.4966666666666667, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.4966666666666667, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.4966666666666667, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 968/1420: scale=0.497, seed=672, took 0.01s [blowup_event] | ETA 15.8 min
+Starting job 969/1420: scale=0.508, seed=672
+[safe_js -> nan] seed=672, scale=0.5083333333333333, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.5083333333333333, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.5083333333333333, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 969/1420: scale=0.508, seed=672, took 0.01s [blowup_event] | ETA 15.7 min
+Starting job 970/1420: scale=0.520, seed=672
+[safe_js -> nan] seed=672, scale=0.52, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.52, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.52, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 970/1420: scale=0.520, seed=672, took 0.01s [blowup_event] | ETA 15.7 min
+Starting job 971/1420: scale=0.532, seed=672
+[safe_js -> nan] seed=672, scale=0.5316666666666667, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.5316666666666667, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.5316666666666667, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 971/1420: scale=0.532, seed=672, took 0.01s [blowup_event] | ETA 15.6 min
+Starting job 972/1420: scale=0.543, seed=672
+[safe_js -> nan] seed=672, scale=0.5433333333333333, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.5433333333333333, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.5433333333333333, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 972/1420: scale=0.543, seed=672, took 0.01s [blowup_event] | ETA 15.6 min
+Starting job 973/1420: scale=0.555, seed=672
+[safe_js -> nan] seed=672, scale=0.555, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.555, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.555, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 973/1420: scale=0.555, seed=672, took 0.01s [blowup_event] | ETA 15.5 min
+Starting job 974/1420: scale=0.567, seed=672
+[safe_js -> nan] seed=672, scale=0.5666666666666667, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.5666666666666667, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.5666666666666667, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 974/1420: scale=0.567, seed=672, took 0.02s [blowup_event] | ETA 15.5 min
+Starting job 975/1420: scale=0.578, seed=672
+[safe_js -> nan] seed=672, scale=0.5783333333333334, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.5783333333333334, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.5783333333333334, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 975/1420: scale=0.578, seed=672, took 0.01s [blowup_event] | ETA 15.4 min
+Starting job 976/1420: scale=0.590, seed=672
+[safe_js -> nan] seed=672, scale=0.5900000000000001, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.5900000000000001, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.5900000000000001, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 976/1420: scale=0.590, seed=672, took 0.01s [blowup_event] | ETA 15.4 min
+Starting job 977/1420: scale=0.602, seed=672
+[safe_js -> nan] seed=672, scale=0.6016666666666667, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.6016666666666667, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.6016666666666667, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 977/1420: scale=0.602, seed=672, took 0.02s [blowup_event] | ETA 15.3 min
+Starting job 978/1420: scale=0.613, seed=672
+[safe_js -> nan] seed=672, scale=0.6133333333333333, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.6133333333333333, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.6133333333333333, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 978/1420: scale=0.613, seed=672, took 0.01s [blowup_event] | ETA 15.3 min
+Starting job 979/1420: scale=0.625, seed=672
+[safe_js -> nan] seed=672, scale=0.625, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.625, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.625, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 979/1420: scale=0.625, seed=672, took 0.01s [blowup_event] | ETA 15.2 min
+Starting job 980/1420: scale=0.637, seed=672
+[safe_js -> nan] seed=672, scale=0.6366666666666667, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.6366666666666667, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.6366666666666667, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 980/1420: scale=0.637, seed=672, took 0.01s [blowup_event] | ETA 15.2 min
+Starting job 981/1420: scale=0.648, seed=672
+[safe_js -> nan] seed=672, scale=0.6483333333333333, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.6483333333333333, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.6483333333333333, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 981/1420: scale=0.648, seed=672, took 0.01s [blowup_event] | ETA 15.1 min
+Starting job 982/1420: scale=0.660, seed=672
+[safe_js -> nan] seed=672, scale=0.66, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.66, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.66, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 982/1420: scale=0.660, seed=672, took 0.01s [blowup_event] | ETA 15.1 min
+Starting job 983/1420: scale=0.672, seed=672
+[safe_js -> nan] seed=672, scale=0.6716666666666666, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.6716666666666666, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.6716666666666666, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 983/1420: scale=0.672, seed=672, took 0.02s [blowup_event] | ETA 15.0 min
+Starting job 984/1420: scale=0.683, seed=672
+[safe_js -> nan] seed=672, scale=0.6833333333333333, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.6833333333333333, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.6833333333333333, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 984/1420: scale=0.683, seed=672, took 0.02s [blowup_event] | ETA 15.0 min
+Starting job 985/1420: scale=0.695, seed=672
+[safe_js -> nan] seed=672, scale=0.695, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.695, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.695, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 985/1420: scale=0.695, seed=672, took 0.01s [blowup_event] | ETA 14.9 min
+Starting job 986/1420: scale=0.707, seed=672
+[safe_js -> nan] seed=672, scale=0.7066666666666667, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.7066666666666667, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.7066666666666667, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 986/1420: scale=0.707, seed=672, took 0.02s [blowup_event] | ETA 14.9 min
+Starting job 987/1420: scale=0.718, seed=672
+[safe_js -> nan] seed=672, scale=0.7183333333333334, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.7183333333333334, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.7183333333333334, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 987/1420: scale=0.718, seed=672, took 0.02s [blowup_event] | ETA 14.8 min
+Starting job 988/1420: scale=0.730, seed=672
+[safe_js -> nan] seed=672, scale=0.73, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.73, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.73, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 988/1420: scale=0.730, seed=672, took 0.01s [blowup_event] | ETA 14.8 min
+Starting job 989/1420: scale=0.742, seed=672
+[safe_js -> nan] seed=672, scale=0.7416666666666667, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.7416666666666667, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.7416666666666667, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 989/1420: scale=0.742, seed=672, took 0.04s [blowup_event] | ETA 14.7 min
+Starting job 990/1420: scale=0.753, seed=672
+[safe_js -> nan] seed=672, scale=0.7533333333333333, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.7533333333333333, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.7533333333333333, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 990/1420: scale=0.753, seed=672, took 0.02s [blowup_event] | ETA 14.7 min
+Starting job 991/1420: scale=0.765, seed=672
+[safe_js -> nan] seed=672, scale=0.765, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.765, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.765, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 991/1420: scale=0.765, seed=672, took 0.10s [blowup_event] | ETA 14.6 min
+Starting job 992/1420: scale=0.777, seed=672
+[safe_js -> nan] seed=672, scale=0.7766666666666667, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.7766666666666667, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.7766666666666667, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 992/1420: scale=0.777, seed=672, took 0.02s [blowup_event] | ETA 14.6 min
+Starting job 993/1420: scale=0.788, seed=672
+[safe_js -> nan] seed=672, scale=0.7883333333333333, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.7883333333333333, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.7883333333333333, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 993/1420: scale=0.788, seed=672, took 0.03s [blowup_event] | ETA 14.5 min
+Starting job 994/1420: scale=0.800, seed=672
+[safe_js -> nan] seed=672, scale=0.8, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.8, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=672, scale=0.8, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 994/1420: scale=0.800, seed=672, took 0.02s [blowup_event] | ETA 14.5 min
+Starting job 995/1420: scale=0.000, seed=686
+Starting job 996/1420: scale=0.010, seed=686
+Starting job 997/1420: scale=0.020, seed=686
+Starting job 998/1420: scale=0.030, seed=686
+Starting job 999/1420: scale=0.040, seed=686
+Starting job 1000/1420: scale=0.050, seed=686
+Finished job 1000/1420: scale=0.050, seed=686, took 3.21s | ETA 14.3 min
+Starting job 1001/1420: scale=0.060, seed=686
+Starting job 1002/1420: scale=0.070, seed=686
+Starting job 1003/1420: scale=0.080, seed=686
+Starting job 1004/1420: scale=0.090, seed=686
+Starting job 1005/1420: scale=0.100, seed=686
+Starting job 1006/1420: scale=0.112, seed=686
+Starting job 1007/1420: scale=0.123, seed=686
+Starting job 1008/1420: scale=0.135, seed=686
+Starting job 1009/1420: scale=0.147, seed=686
+Starting job 1010/1420: scale=0.158, seed=686
+Finished job 1010/1420: scale=0.158, seed=686, took 2.41s | ETA 14.0 min
+Starting job 1011/1420: scale=0.170, seed=686
+Starting job 1012/1420: scale=0.182, seed=686
+Starting job 1013/1420: scale=0.193, seed=686
+Starting job 1014/1420: scale=0.205, seed=686
+Starting job 1015/1420: scale=0.217, seed=686
+Starting job 1016/1420: scale=0.228, seed=686
+Starting job 1017/1420: scale=0.240, seed=686
+Starting job 1018/1420: scale=0.252, seed=686
+Starting job 1019/1420: scale=0.263, seed=686
+Starting job 1020/1420: scale=0.275, seed=686
+Finished job 1020/1420: scale=0.275, seed=686, took 2.35s | ETA 13.7 min
+Starting job 1021/1420: scale=0.287, seed=686
+Starting job 1022/1420: scale=0.298, seed=686
+Starting job 1023/1420: scale=0.310, seed=686
+Starting job 1024/1420: scale=0.322, seed=686
+Starting job 1025/1420: scale=0.333, seed=686
+Starting job 1026/1420: scale=0.345, seed=686
+Starting job 1027/1420: scale=0.357, seed=686
+Starting job 1028/1420: scale=0.368, seed=686
+Starting job 1029/1420: scale=0.380, seed=686
+Starting job 1030/1420: scale=0.392, seed=686
+Finished job 1030/1420: scale=0.392, seed=686, took 2.45s | ETA 13.4 min
+Starting job 1031/1420: scale=0.403, seed=686
+Starting job 1032/1420: scale=0.415, seed=686
+Starting job 1033/1420: scale=0.427, seed=686
+Starting job 1034/1420: scale=0.438, seed=686
+Starting job 1035/1420: scale=0.450, seed=686
+Starting job 1036/1420: scale=0.462, seed=686
+Starting job 1037/1420: scale=0.473, seed=686
+Starting job 1038/1420: scale=0.485, seed=686
+Starting job 1039/1420: scale=0.497, seed=686
+Starting job 1040/1420: scale=0.508, seed=686
+Finished job 1040/1420: scale=0.508, seed=686, took 2.05s | ETA 13.0 min
+Starting job 1041/1420: scale=0.520, seed=686
+Starting job 1042/1420: scale=0.532, seed=686
+Starting job 1043/1420: scale=0.543, seed=686
+Starting job 1044/1420: scale=0.555, seed=686
+Starting job 1045/1420: scale=0.567, seed=686
+Starting job 1046/1420: scale=0.578, seed=686
+Starting job 1047/1420: scale=0.590, seed=686
+Starting job 1048/1420: scale=0.602, seed=686
+Starting job 1049/1420: scale=0.613, seed=686
+Starting job 1050/1420: scale=0.625, seed=686
+Finished job 1050/1420: scale=0.625, seed=686, took 1.38s | ETA 12.7 min
+Starting job 1051/1420: scale=0.637, seed=686
+Starting job 1052/1420: scale=0.648, seed=686
+Starting job 1053/1420: scale=0.660, seed=686
+[safe_js -> nan] seed=686, scale=0.66, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=686, scale=0.66, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=686, scale=0.66, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1053/1420: scale=0.660, seed=686, took 0.27s [blowup_event] | ETA 12.5 min
+Starting job 1054/1420: scale=0.672, seed=686
+[safe_js -> nan] seed=686, scale=0.6716666666666666, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=686, scale=0.6716666666666666, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=686, scale=0.6716666666666666, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1054/1420: scale=0.672, seed=686, took 0.16s [blowup_event] | ETA 12.5 min
+Starting job 1055/1420: scale=0.683, seed=686
+[safe_js -> nan] seed=686, scale=0.6833333333333333, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=686, scale=0.6833333333333333, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=686, scale=0.6833333333333333, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1055/1420: scale=0.683, seed=686, took 0.16s [blowup_event] | ETA 12.4 min
+Starting job 1056/1420: scale=0.695, seed=686
+[safe_js -> nan] seed=686, scale=0.695, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=686, scale=0.695, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=686, scale=0.695, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1056/1420: scale=0.695, seed=686, took 0.15s [blowup_event] | ETA 12.4 min
+Starting job 1057/1420: scale=0.707, seed=686
+[safe_js -> nan] seed=686, scale=0.7066666666666667, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=686, scale=0.7066666666666667, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=686, scale=0.7066666666666667, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1057/1420: scale=0.707, seed=686, took 0.14s [blowup_event] | ETA 12.4 min
+Starting job 1058/1420: scale=0.718, seed=686
+[safe_js -> nan] seed=686, scale=0.7183333333333334, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=686, scale=0.7183333333333334, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=686, scale=0.7183333333333334, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1058/1420: scale=0.718, seed=686, took 0.14s [blowup_event] | ETA 12.3 min
+Starting job 1059/1420: scale=0.730, seed=686
+[safe_js -> nan] seed=686, scale=0.73, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=686, scale=0.73, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=686, scale=0.73, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1059/1420: scale=0.730, seed=686, took 0.14s [blowup_event] | ETA 12.3 min
+Starting job 1060/1420: scale=0.742, seed=686
+[safe_js -> nan] seed=686, scale=0.7416666666666667, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=686, scale=0.7416666666666667, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=686, scale=0.7416666666666667, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1060/1420: scale=0.742, seed=686, took 0.14s [blowup_event] | ETA 12.2 min
+Starting job 1061/1420: scale=0.753, seed=686
+[safe_js -> nan] seed=686, scale=0.7533333333333333, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=686, scale=0.7533333333333333, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=686, scale=0.7533333333333333, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1061/1420: scale=0.753, seed=686, took 0.19s [blowup_event] | ETA 12.2 min
+Starting job 1062/1420: scale=0.765, seed=686
+[safe_js -> nan] seed=686, scale=0.765, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=686, scale=0.765, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=686, scale=0.765, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1062/1420: scale=0.765, seed=686, took 0.14s [blowup_event] | ETA 12.1 min
+Starting job 1063/1420: scale=0.777, seed=686
+[safe_js -> nan] seed=686, scale=0.7766666666666667, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=686, scale=0.7766666666666667, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=686, scale=0.7766666666666667, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1063/1420: scale=0.777, seed=686, took 0.17s [blowup_event] | ETA 12.1 min
+Starting job 1064/1420: scale=0.788, seed=686
+[safe_js -> nan] seed=686, scale=0.7883333333333333, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=686, scale=0.7883333333333333, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=686, scale=0.7883333333333333, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1064/1420: scale=0.788, seed=686, took 0.13s [blowup_event] | ETA 12.0 min
+Starting job 1065/1420: scale=0.800, seed=686
+[safe_js -> nan] seed=686, scale=0.8, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=686, scale=0.8, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=686, scale=0.8, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1065/1420: scale=0.800, seed=686, took 0.15s [blowup_event] | ETA 12.0 min
+Starting job 1066/1420: scale=0.000, seed=776
+Starting job 1067/1420: scale=0.010, seed=776
+Starting job 1068/1420: scale=0.020, seed=776
+Starting job 1069/1420: scale=0.030, seed=776
+Starting job 1070/1420: scale=0.040, seed=776
+Finished job 1070/1420: scale=0.040, seed=776, took 2.71s | ETA 11.9 min
+Starting job 1071/1420: scale=0.050, seed=776
+Starting job 1072/1420: scale=0.060, seed=776
+Starting job 1073/1420: scale=0.070, seed=776
+Starting job 1074/1420: scale=0.080, seed=776
+Starting job 1075/1420: scale=0.090, seed=776
+Starting job 1076/1420: scale=0.100, seed=776
+Starting job 1077/1420: scale=0.112, seed=776
+Starting job 1078/1420: scale=0.123, seed=776
+Starting job 1079/1420: scale=0.135, seed=776
+Starting job 1080/1420: scale=0.147, seed=776
+Finished job 1080/1420: scale=0.147, seed=776, took 2.23s | ETA 11.5 min
+Starting job 1081/1420: scale=0.158, seed=776
+Starting job 1082/1420: scale=0.170, seed=776
+Starting job 1083/1420: scale=0.182, seed=776
+Starting job 1084/1420: scale=0.193, seed=776
+Starting job 1085/1420: scale=0.205, seed=776
+Starting job 1086/1420: scale=0.217, seed=776
+Starting job 1087/1420: scale=0.228, seed=776
+Starting job 1088/1420: scale=0.240, seed=776
+Starting job 1089/1420: scale=0.252, seed=776
+Starting job 1090/1420: scale=0.263, seed=776
+Finished job 1090/1420: scale=0.263, seed=776, took 1.63s | ETA 11.2 min
+Starting job 1091/1420: scale=0.275, seed=776
+Starting job 1092/1420: scale=0.287, seed=776
+Starting job 1093/1420: scale=0.298, seed=776
+Starting job 1094/1420: scale=0.310, seed=776
+Starting job 1095/1420: scale=0.322, seed=776
+Starting job 1096/1420: scale=0.333, seed=776
+Starting job 1097/1420: scale=0.345, seed=776
+Starting job 1098/1420: scale=0.357, seed=776
+Starting job 1099/1420: scale=0.368, seed=776
+Starting job 1100/1420: scale=0.380, seed=776
+Finished job 1100/1420: scale=0.380, seed=776, took 1.39s | ETA 10.8 min
+Starting job 1101/1420: scale=0.392, seed=776
+Starting job 1102/1420: scale=0.403, seed=776
+Starting job 1103/1420: scale=0.415, seed=776
+Starting job 1104/1420: scale=0.427, seed=776
+Starting job 1105/1420: scale=0.438, seed=776
+Starting job 1106/1420: scale=0.450, seed=776
+Starting job 1107/1420: scale=0.462, seed=776
+Finished job 1107/1420: scale=0.462, seed=776, took 0.65s [blowup_event] | ETA 10.5 min
+Starting job 1108/1420: scale=0.473, seed=776
+[safe_js -> nan] seed=776, scale=0.4733333333333334, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.4733333333333334, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.4733333333333334, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1108/1420: scale=0.473, seed=776, took 0.28s [blowup_event] | ETA 10.5 min
+Starting job 1109/1420: scale=0.485, seed=776
+[safe_js -> nan] seed=776, scale=0.485, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.485, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.485, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1109/1420: scale=0.485, seed=776, took 0.18s [blowup_event] | ETA 10.5 min
+Starting job 1110/1420: scale=0.497, seed=776
+[safe_js -> nan] seed=776, scale=0.4966666666666667, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.4966666666666667, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.4966666666666667, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1110/1420: scale=0.497, seed=776, took 0.18s [blowup_event] | ETA 10.4 min
+Starting job 1111/1420: scale=0.508, seed=776
+[safe_js -> nan] seed=776, scale=0.5083333333333333, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.5083333333333333, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.5083333333333333, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1111/1420: scale=0.508, seed=776, took 0.20s [blowup_event] | ETA 10.4 min
+Starting job 1112/1420: scale=0.520, seed=776
+[safe_js -> nan] seed=776, scale=0.52, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.52, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.52, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1112/1420: scale=0.520, seed=776, took 0.17s [blowup_event] | ETA 10.3 min
+Starting job 1113/1420: scale=0.532, seed=776
+[safe_js -> nan] seed=776, scale=0.5316666666666667, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.5316666666666667, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.5316666666666667, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1113/1420: scale=0.532, seed=776, took 0.17s [blowup_event] | ETA 10.3 min
+Starting job 1114/1420: scale=0.543, seed=776
+[safe_js -> nan] seed=776, scale=0.5433333333333333, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.5433333333333333, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.5433333333333333, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1114/1420: scale=0.543, seed=776, took 0.17s [blowup_event] | ETA 10.3 min
+Starting job 1115/1420: scale=0.555, seed=776
+[safe_js -> nan] seed=776, scale=0.555, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.555, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.555, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1115/1420: scale=0.555, seed=776, took 0.15s [blowup_event] | ETA 10.2 min
+Starting job 1116/1420: scale=0.567, seed=776
+[safe_js -> nan] seed=776, scale=0.5666666666666667, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.5666666666666667, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.5666666666666667, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1116/1420: scale=0.567, seed=776, took 0.15s [blowup_event] | ETA 10.2 min
+Starting job 1117/1420: scale=0.578, seed=776
+[safe_js -> nan] seed=776, scale=0.5783333333333334, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.5783333333333334, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.5783333333333334, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1117/1420: scale=0.578, seed=776, took 0.22s [blowup_event] | ETA 10.1 min
+Starting job 1118/1420: scale=0.590, seed=776
+[safe_js -> nan] seed=776, scale=0.5900000000000001, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.5900000000000001, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.5900000000000001, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1118/1420: scale=0.590, seed=776, took 0.20s [blowup_event] | ETA 10.1 min
+Starting job 1119/1420: scale=0.602, seed=776
+[safe_js -> nan] seed=776, scale=0.6016666666666667, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.6016666666666667, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.6016666666666667, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1119/1420: scale=0.602, seed=776, took 0.20s [blowup_event] | ETA 10.0 min
+Starting job 1120/1420: scale=0.613, seed=776
+[safe_js -> nan] seed=776, scale=0.6133333333333333, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.6133333333333333, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.6133333333333333, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1120/1420: scale=0.613, seed=776, took 0.22s [blowup_event] | ETA 10.0 min
+Starting job 1121/1420: scale=0.625, seed=776
+[safe_js -> nan] seed=776, scale=0.625, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.625, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.625, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1121/1420: scale=0.625, seed=776, took 0.22s [blowup_event] | ETA 10.0 min
+Starting job 1122/1420: scale=0.637, seed=776
+[safe_js -> nan] seed=776, scale=0.6366666666666667, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.6366666666666667, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.6366666666666667, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1122/1420: scale=0.637, seed=776, took 0.25s [blowup_event] | ETA 9.9 min
+Starting job 1123/1420: scale=0.648, seed=776
+[safe_js -> nan] seed=776, scale=0.6483333333333333, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.6483333333333333, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.6483333333333333, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1123/1420: scale=0.648, seed=776, took 0.19s [blowup_event] | ETA 9.9 min
+Starting job 1124/1420: scale=0.660, seed=776
+[safe_js -> nan] seed=776, scale=0.66, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.66, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.66, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1124/1420: scale=0.660, seed=776, took 0.24s [blowup_event] | ETA 9.8 min
+Starting job 1125/1420: scale=0.672, seed=776
+[safe_js -> nan] seed=776, scale=0.6716666666666666, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.6716666666666666, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.6716666666666666, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1125/1420: scale=0.672, seed=776, took 0.24s [blowup_event] | ETA 9.8 min
+Starting job 1126/1420: scale=0.683, seed=776
+[safe_js -> nan] seed=776, scale=0.6833333333333333, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.6833333333333333, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.6833333333333333, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1126/1420: scale=0.683, seed=776, took 0.21s [blowup_event] | ETA 9.8 min
+Starting job 1127/1420: scale=0.695, seed=776
+[safe_js -> nan] seed=776, scale=0.695, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.695, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.695, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1127/1420: scale=0.695, seed=776, took 0.25s [blowup_event] | ETA 9.7 min
+Starting job 1128/1420: scale=0.707, seed=776
+[safe_js -> nan] seed=776, scale=0.7066666666666667, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.7066666666666667, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.7066666666666667, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1128/1420: scale=0.707, seed=776, took 0.22s [blowup_event] | ETA 9.7 min
+Starting job 1129/1420: scale=0.718, seed=776
+[safe_js -> nan] seed=776, scale=0.7183333333333334, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.7183333333333334, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.7183333333333334, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1129/1420: scale=0.718, seed=776, took 0.23s [blowup_event] | ETA 9.6 min
+Starting job 1130/1420: scale=0.730, seed=776
+[safe_js -> nan] seed=776, scale=0.73, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.73, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.73, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1130/1420: scale=0.730, seed=776, took 0.25s [blowup_event] | ETA 9.6 min
+Starting job 1131/1420: scale=0.742, seed=776
+[safe_js -> nan] seed=776, scale=0.7416666666666667, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.7416666666666667, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.7416666666666667, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1131/1420: scale=0.742, seed=776, took 0.18s [blowup_event] | ETA 9.6 min
+Starting job 1132/1420: scale=0.753, seed=776
+[safe_js -> nan] seed=776, scale=0.7533333333333333, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.7533333333333333, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.7533333333333333, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1132/1420: scale=0.753, seed=776, took 0.21s [blowup_event] | ETA 9.5 min
+Starting job 1133/1420: scale=0.765, seed=776
+[safe_js -> nan] seed=776, scale=0.765, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.765, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.765, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1133/1420: scale=0.765, seed=776, took 0.18s [blowup_event] | ETA 9.5 min
+Starting job 1134/1420: scale=0.777, seed=776
+[safe_js -> nan] seed=776, scale=0.7766666666666667, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.7766666666666667, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.7766666666666667, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1134/1420: scale=0.777, seed=776, took 0.19s [blowup_event] | ETA 9.4 min
+Starting job 1135/1420: scale=0.788, seed=776
+[safe_js -> nan] seed=776, scale=0.7883333333333333, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.7883333333333333, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.7883333333333333, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1135/1420: scale=0.788, seed=776, took 0.27s [blowup_event] | ETA 9.4 min
+Starting job 1136/1420: scale=0.800, seed=776
+[safe_js -> nan] seed=776, scale=0.8, label=x: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.8, label=y: too few valid points (0/7501); bad_x=0, bad_y=7501
+[safe_js -> nan] seed=776, scale=0.8, label=z: too few valid points (0/7501); bad_x=0, bad_y=7501
+Finished job 1136/1420: scale=0.800, seed=776, took 0.19s [blowup_event] | ETA 9.3 min
+Starting job 1137/1420: scale=0.000, seed=787
+Starting job 1138/1420: scale=0.010, seed=787
+Starting job 1139/1420: scale=0.020, seed=787
+Starting job 1140/1420: scale=0.030, seed=787
+Finished job 1140/1420: scale=0.030, seed=787, took 2.71s | ETA 9.2 min
+Starting job 1141/1420: scale=0.040, seed=787
+Starting job 1142/1420: scale=0.050, seed=787
+Starting job 1143/1420: scale=0.060, seed=787
+Starting job 1144/1420: scale=0.070, seed=787
+Starting job 1145/1420: scale=0.080, seed=787
+Starting job 1146/1420: scale=0.090, seed=787
+Starting job 1147/1420: scale=0.100, seed=787
+Starting job 1148/1420: scale=0.112, seed=787
+Starting job 1149/1420: scale=0.123, seed=787
+Starting job 1150/1420: scale=0.135, seed=787
+Finished job 1150/1420: scale=0.135, seed=787, took 2.70s | ETA 8.9 min
+Starting job 1151/1420: scale=0.147, seed=787
+Starting job 1152/1420: scale=0.158, seed=787
+Starting job 1153/1420: scale=0.170, seed=787
+Starting job 1154/1420: scale=0.182, seed=787
+Starting job 1155/1420: scale=0.193, seed=787
+Starting job 1156/1420: scale=0.205, seed=787
+Starting job 1157/1420: scale=0.217, seed=787
+Starting job 1158/1420: scale=0.228, seed=787
+Starting job 1159/1420: scale=0.240, seed=787
+Starting job 1160/1420: scale=0.252, seed=787
+Finished job 1160/1420: scale=0.252, seed=787, took 2.72s | ETA 8.6 min
+Starting job 1161/1420: scale=0.263, seed=787
+Starting job 1162/1420: scale=0.275, seed=787
+Starting job 1163/1420: scale=0.287, seed=787
+Starting job 1164/1420: scale=0.298, seed=787
+Starting job 1165/1420: scale=0.310, seed=787
+Starting job 1166/1420: scale=0.322, seed=787
+Starting job 1167/1420: scale=0.333, seed=787
+Starting job 1168/1420: scale=0.345, seed=787
+Starting job 1169/1420: scale=0.357, seed=787
+Starting job 1170/1420: scale=0.368, seed=787
+Finished job 1170/1420: scale=0.368, seed=787, took 2.54s | ETA 8.3 min
+Starting job 1171/1420: scale=0.380, seed=787
+Starting job 1172/1420: scale=0.392, seed=787
+Starting job 1173/1420: scale=0.403, seed=787
+Starting job 1174/1420: scale=0.415, seed=787
+Starting job 1175/1420: scale=0.427, seed=787
+Starting job 1176/1420: scale=0.438, seed=787
+Starting job 1177/1420: scale=0.450, seed=787
+Starting job 1178/1420: scale=0.462, seed=787
+Starting job 1179/1420: scale=0.473, seed=787
+Starting job 1180/1420: scale=0.485, seed=787
+Finished job 1180/1420: scale=0.485, seed=787, took 2.71s | ETA 8.0 min
+Starting job 1181/1420: scale=0.497, seed=787
+Starting job 1182/1420: scale=0.508, seed=787
+Starting job 1183/1420: scale=0.520, seed=787
+Starting job 1184/1420: scale=0.532, seed=787
+Starting job 1185/1420: scale=0.543, seed=787
+Starting job 1186/1420: scale=0.555, seed=787
+Starting job 1187/1420: scale=0.567, seed=787
+Starting job 1188/1420: scale=0.578, seed=787
+Starting job 1189/1420: scale=0.590, seed=787
+Starting job 1190/1420: scale=0.602, seed=787
+Finished job 1190/1420: scale=0.602, seed=787, took 2.72s | ETA 7.7 min
+Starting job 1191/1420: scale=0.613, seed=787
+Starting job 1192/1420: scale=0.625, seed=787
+Starting job 1193/1420: scale=0.637, seed=787
+Starting job 1194/1420: scale=0.648, seed=787
+Starting job 1195/1420: scale=0.660, seed=787
+Starting job 1196/1420: scale=0.672, seed=787
+Starting job 1197/1420: scale=0.683, seed=787
+Starting job 1198/1420: scale=0.695, seed=787
+Starting job 1199/1420: scale=0.707, seed=787
+Starting job 1200/1420: scale=0.718, seed=787
+Finished job 1200/1420: scale=0.718, seed=787, took 2.74s | ETA 7.4 min
+Starting job 1201/1420: scale=0.730, seed=787
+Starting job 1202/1420: scale=0.742, seed=787
+Starting job 1203/1420: scale=0.753, seed=787
+Starting job 1204/1420: scale=0.765, seed=787
+Starting job 1205/1420: scale=0.777, seed=787
+Starting job 1206/1420: scale=0.788, seed=787
+Starting job 1207/1420: scale=0.800, seed=787
+Starting job 1208/1420: scale=0.000, seed=832
+Starting job 1209/1420: scale=0.010, seed=832
+Starting job 1210/1420: scale=0.020, seed=832
+Finished job 1210/1420: scale=0.020, seed=832, took 2.65s | ETA 7.1 min
+Starting job 1211/1420: scale=0.030, seed=832
+Starting job 1212/1420: scale=0.040, seed=832
+Starting job 1213/1420: scale=0.050, seed=832
+Starting job 1214/1420: scale=0.060, seed=832
+Starting job 1215/1420: scale=0.070, seed=832
+Starting job 1216/1420: scale=0.080, seed=832
+Starting job 1217/1420: scale=0.090, seed=832
+Starting job 1218/1420: scale=0.100, seed=832
+Starting job 1219/1420: scale=0.112, seed=832
+Starting job 1220/1420: scale=0.123, seed=832
+Finished job 1220/1420: scale=0.123, seed=832, took 3.12s | ETA 6.7 min
+Starting job 1221/1420: scale=0.135, seed=832
+Starting job 1222/1420: scale=0.147, seed=832
+Starting job 1223/1420: scale=0.158, seed=832
+Starting job 1224/1420: scale=0.170, seed=832
+Starting job 1225/1420: scale=0.182, seed=832
+Starting job 1226/1420: scale=0.193, seed=832
+Starting job 1227/1420: scale=0.205, seed=832
+Starting job 1228/1420: scale=0.217, seed=832
+Starting job 1229/1420: scale=0.228, seed=832
+Starting job 1230/1420: scale=0.240, seed=832
+Finished job 1230/1420: scale=0.240, seed=832, took 3.74s | ETA 6.4 min
+Starting job 1231/1420: scale=0.252, seed=832
+Starting job 1232/1420: scale=0.263, seed=832
+Starting job 1233/1420: scale=0.275, seed=832
+Starting job 1234/1420: scale=0.287, seed=832
+Starting job 1235/1420: scale=0.298, seed=832
+Starting job 1236/1420: scale=0.310, seed=832
+Starting job 1237/1420: scale=0.322, seed=832
+Starting job 1238/1420: scale=0.333, seed=832
+Starting job 1239/1420: scale=0.345, seed=832
+Starting job 1240/1420: scale=0.357, seed=832
+Finished job 1240/1420: scale=0.357, seed=832, took 3.87s | ETA 6.1 min
+Starting job 1241/1420: scale=0.368, seed=832
+Starting job 1242/1420: scale=0.380, seed=832
+Starting job 1243/1420: scale=0.392, seed=832
+Starting job 1244/1420: scale=0.403, seed=832
+Starting job 1245/1420: scale=0.415, seed=832
+Starting job 1246/1420: scale=0.427, seed=832
+Starting job 1247/1420: scale=0.438, seed=832
+Starting job 1248/1420: scale=0.450, seed=832
+Starting job 1249/1420: scale=0.462, seed=832
+Starting job 1250/1420: scale=0.473, seed=832
+Finished job 1250/1420: scale=0.473, seed=832, took 4.37s | ETA 5.9 min
+Starting job 1251/1420: scale=0.485, seed=832
+Starting job 1252/1420: scale=0.497, seed=832
+Starting job 1253/1420: scale=0.508, seed=832
+Starting job 1254/1420: scale=0.520, seed=832
+Starting job 1255/1420: scale=0.532, seed=832
+Starting job 1256/1420: scale=0.543, seed=832
+Starting job 1257/1420: scale=0.555, seed=832
+Starting job 1258/1420: scale=0.567, seed=832
+Starting job 1259/1420: scale=0.578, seed=832
+Starting job 1260/1420: scale=0.590, seed=832
+Finished job 1260/1420: scale=0.590, seed=832, took 4.87s | ETA 5.6 min
+Starting job 1261/1420: scale=0.602, seed=832
+Starting job 1262/1420: scale=0.613, seed=832
+Starting job 1263/1420: scale=0.625, seed=832
+Starting job 1264/1420: scale=0.637, seed=832
+Starting job 1265/1420: scale=0.648, seed=832
+Starting job 1266/1420: scale=0.660, seed=832
+Starting job 1267/1420: scale=0.672, seed=832
+Starting job 1268/1420: scale=0.683, seed=832
+Starting job 1269/1420: scale=0.695, seed=832
+Starting job 1270/1420: scale=0.707, seed=832
+Finished job 1270/1420: scale=0.707, seed=832, took 5.04s | ETA 5.3 min
+Starting job 1271/1420: scale=0.718, seed=832
+Starting job 1272/1420: scale=0.730, seed=832
+Starting job 1273/1420: scale=0.742, seed=832
+Starting job 1274/1420: scale=0.753, seed=832
+Starting job 1275/1420: scale=0.765, seed=832
+Starting job 1276/1420: scale=0.777, seed=832
+Starting job 1277/1420: scale=0.788, seed=832
+Starting job 1278/1420: scale=0.800, seed=832
+Starting job 1279/1420: scale=0.000, seed=942
+Starting job 1280/1420: scale=0.010, seed=942
+Finished job 1280/1420: scale=0.010, seed=942, took 2.84s | ETA 5.0 min
+Starting job 1281/1420: scale=0.020, seed=942
+Starting job 1282/1420: scale=0.030, seed=942
+Starting job 1283/1420: scale=0.040, seed=942
+Starting job 1284/1420: scale=0.050, seed=942
+Starting job 1285/1420: scale=0.060, seed=942
+Starting job 1286/1420: scale=0.070, seed=942
+Starting job 1287/1420: scale=0.080, seed=942
+Starting job 1288/1420: scale=0.090, seed=942
+Starting job 1289/1420: scale=0.100, seed=942
+Starting job 1290/1420: scale=0.112, seed=942
+Finished job 1290/1420: scale=0.112, seed=942, took 2.76s | ETA 4.6 min
+Starting job 1291/1420: scale=0.123, seed=942
+Starting job 1292/1420: scale=0.135, seed=942
+Starting job 1293/1420: scale=0.147, seed=942
+Starting job 1294/1420: scale=0.158, seed=942
+Starting job 1295/1420: scale=0.170, seed=942
+Starting job 1296/1420: scale=0.182, seed=942
+Starting job 1297/1420: scale=0.193, seed=942
+Starting job 1298/1420: scale=0.205, seed=942
+Starting job 1299/1420: scale=0.217, seed=942
+Starting job 1300/1420: scale=0.228, seed=942
+Finished job 1300/1420: scale=0.228, seed=942, took 2.45s | ETA 4.3 min
+Starting job 1301/1420: scale=0.240, seed=942
+Starting job 1302/1420: scale=0.252, seed=942
+Starting job 1303/1420: scale=0.263, seed=942
+Starting job 1304/1420: scale=0.275, seed=942
+Starting job 1305/1420: scale=0.287, seed=942
+Starting job 1306/1420: scale=0.298, seed=942
+Starting job 1307/1420: scale=0.310, seed=942
+Starting job 1308/1420: scale=0.322, seed=942
+Starting job 1309/1420: scale=0.333, seed=942
+Starting job 1310/1420: scale=0.345, seed=942
+Finished job 1310/1420: scale=0.345, seed=942, took 2.17s | ETA 3.9 min
+Starting job 1311/1420: scale=0.357, seed=942
+Starting job 1312/1420: scale=0.368, seed=942
+Starting job 1313/1420: scale=0.380, seed=942
+Starting job 1314/1420: scale=0.392, seed=942
+Starting job 1315/1420: scale=0.403, seed=942
+Starting job 1316/1420: scale=0.415, seed=942
+Starting job 1317/1420: scale=0.427, seed=942
+Starting job 1318/1420: scale=0.438, seed=942
+Starting job 1319/1420: scale=0.450, seed=942
+Starting job 1320/1420: scale=0.462, seed=942
+Finished job 1320/1420: scale=0.462, seed=942, took 2.08s | ETA 3.6 min
+Starting job 1321/1420: scale=0.473, seed=942
+Starting job 1322/1420: scale=0.485, seed=942
+Starting job 1323/1420: scale=0.497, seed=942
+Starting job 1324/1420: scale=0.508, seed=942
+Starting job 1325/1420: scale=0.520, seed=942
+Starting job 1326/1420: scale=0.532, seed=942
+Starting job 1327/1420: scale=0.543, seed=942
+Starting job 1328/1420: scale=0.555, seed=942
+Starting job 1329/1420: scale=0.567, seed=942
+Starting job 1330/1420: scale=0.578, seed=942
+Finished job 1330/1420: scale=0.578, seed=942, took 1.75s | ETA 3.2 min
+Starting job 1331/1420: scale=0.590, seed=942
+Starting job 1332/1420: scale=0.602, seed=942
+Starting job 1333/1420: scale=0.613, seed=942
+Starting job 1334/1420: scale=0.625, seed=942
+Starting job 1335/1420: scale=0.637, seed=942
+Starting job 1336/1420: scale=0.648, seed=942
+Starting job 1337/1420: scale=0.660, seed=942
+Starting job 1338/1420: scale=0.672, seed=942
+Starting job 1339/1420: scale=0.683, seed=942
+Starting job 1340/1420: scale=0.695, seed=942
+Finished job 1340/1420: scale=0.695, seed=942, took 1.67s | ETA 2.9 min
+Starting job 1341/1420: scale=0.707, seed=942
+Starting job 1342/1420: scale=0.718, seed=942
+Starting job 1343/1420: scale=0.730, seed=942
+Starting job 1344/1420: scale=0.742, seed=942
+Starting job 1345/1420: scale=0.753, seed=942
+Starting job 1346/1420: scale=0.765, seed=942
+Starting job 1347/1420: scale=0.777, seed=942
+Starting job 1348/1420: scale=0.788, seed=942
+Starting job 1349/1420: scale=0.800, seed=942
+Starting job 1350/1420: scale=0.000, seed=978
+Finished job 1350/1420: scale=0.000, seed=978, took 2.98s | ETA 2.5 min
+Starting job 1351/1420: scale=0.010, seed=978
+Starting job 1352/1420: scale=0.020, seed=978
+Starting job 1353/1420: scale=0.030, seed=978
+Starting job 1354/1420: scale=0.040, seed=978
+Starting job 1355/1420: scale=0.050, seed=978
+Starting job 1356/1420: scale=0.060, seed=978
+Starting job 1357/1420: scale=0.070, seed=978
+Starting job 1358/1420: scale=0.080, seed=978
+Starting job 1359/1420: scale=0.090, seed=978
+Starting job 1360/1420: scale=0.100, seed=978
+Finished job 1360/1420: scale=0.100, seed=978, took 0.72s | ETA 2.1 min
+Starting job 1361/1420: scale=0.112, seed=978
+Starting job 1362/1420: scale=0.123, seed=978
+Starting job 1363/1420: scale=0.135, seed=978
+Starting job 1364/1420: scale=0.147, seed=978
+Starting job 1365/1420: scale=0.158, seed=978
+Starting job 1366/1420: scale=0.170, seed=978
+Starting job 1367/1420: scale=0.182, seed=978
+Starting job 1368/1420: scale=0.193, seed=978
+Starting job 1369/1420: scale=0.205, seed=978
+Starting job 1370/1420: scale=0.217, seed=978
+Finished job 1370/1420: scale=0.217, seed=978, took 0.32s | ETA 1.8 min
+Starting job 1371/1420: scale=0.228, seed=978
+Starting job 1372/1420: scale=0.240, seed=978
+Starting job 1373/1420: scale=0.252, seed=978
+Starting job 1374/1420: scale=0.263, seed=978
+Starting job 1375/1420: scale=0.275, seed=978
+Starting job 1376/1420: scale=0.287, seed=978
+Starting job 1377/1420: scale=0.298, seed=978
+Starting job 1378/1420: scale=0.310, seed=978
+Starting job 1379/1420: scale=0.322, seed=978
+Starting job 1380/1420: scale=0.333, seed=978
+Finished job 1380/1420: scale=0.333, seed=978, took 0.36s | ETA 1.4 min
+Starting job 1381/1420: scale=0.345, seed=978
+Starting job 1382/1420: scale=0.357, seed=978
+Starting job 1383/1420: scale=0.368, seed=978
+Starting job 1384/1420: scale=0.380, seed=978
+Starting job 1385/1420: scale=0.392, seed=978
+Starting job 1386/1420: scale=0.403, seed=978
+Starting job 1387/1420: scale=0.415, seed=978
+Starting job 1388/1420: scale=0.427, seed=978
+Starting job 1389/1420: scale=0.438, seed=978
+Starting job 1390/1420: scale=0.450, seed=978
+Finished job 1390/1420: scale=0.450, seed=978, took 0.28s | ETA 1.0 min
+Starting job 1391/1420: scale=0.462, seed=978
+Starting job 1392/1420: scale=0.473, seed=978
+Starting job 1393/1420: scale=0.485, seed=978
+Starting job 1394/1420: scale=0.497, seed=978
+Starting job 1395/1420: scale=0.508, seed=978
+Starting job 1396/1420: scale=0.520, seed=978
+Starting job 1397/1420: scale=0.532, seed=978
+Starting job 1398/1420: scale=0.543, seed=978
+Starting job 1399/1420: scale=0.555, seed=978
+Starting job 1400/1420: scale=0.567, seed=978
+Finished job 1400/1420: scale=0.567, seed=978, took 0.22s | ETA 0.7 min
+Starting job 1401/1420: scale=0.578, seed=978
+Starting job 1402/1420: scale=0.590, seed=978
+Starting job 1403/1420: scale=0.602, seed=978
+Starting job 1404/1420: scale=0.613, seed=978
+Starting job 1405/1420: scale=0.625, seed=978
+Starting job 1406/1420: scale=0.637, seed=978
+Starting job 1407/1420: scale=0.648, seed=978
+Starting job 1408/1420: scale=0.660, seed=978
+Starting job 1409/1420: scale=0.672, seed=978
+Starting job 1410/1420: scale=0.683, seed=978
+Finished job 1410/1420: scale=0.683, seed=978, took 0.26s | ETA 0.3 min
+Starting job 1411/1420: scale=0.695, seed=978
+Starting job 1412/1420: scale=0.707, seed=978
+Starting job 1413/1420: scale=0.718, seed=978
+Starting job 1414/1420: scale=0.730, seed=978
+Starting job 1415/1420: scale=0.742, seed=978
+Starting job 1416/1420: scale=0.753, seed=978
+Starting job 1417/1420: scale=0.765, seed=978
+Starting job 1418/1420: scale=0.777, seed=978
+Starting job 1419/1420: scale=0.788, seed=978
+Starting job 1420/1420: scale=0.800, seed=978
+Finished job 1420/1420: scale=0.800, seed=978, took 0.22s | ETA 0.0 min
+
+Total runtime: 2921.67s (48.69 min)
+
+JS summary by scale:
+scale=0.000, failed=0/20, x=0.0728±0.0000, y=0.0705±0.0000, z=0.0523±0.0000
+scale=0.010, failed=0/20, x=0.0730±0.0179, y=0.0749±0.0157, z=0.0604±0.0065
+scale=0.020, failed=0/20, x=0.0683±0.0161, y=0.0704±0.0135, z=0.0716±0.0168
+scale=0.030, failed=0/20, x=0.0652±0.0120, y=0.0686±0.0107, z=0.0836±0.0254
+scale=0.040, failed=0/20, x=0.0781±0.0212, y=0.0796±0.0217, z=0.0992±0.0355
+scale=0.050, failed=0/20, x=0.0842±0.0288, y=0.0866±0.0254, z=0.1079±0.0456
+scale=0.060, failed=0/20, x=0.0870±0.0200, y=0.0882±0.0241, z=0.1231±0.0509
+scale=0.070, failed=0/20, x=0.1241±0.1495, y=0.1260±0.1493, z=0.1574±0.1336
+scale=0.080, failed=0/20, x=0.1625±0.2130, y=0.1661±0.2119, z=0.1965±0.1949
+scale=0.090, failed=0/20, x=0.2041±0.2478, y=0.2037±0.2467, z=0.2372±0.2229
+scale=0.100, failed=0/20, x=0.2188±0.2511, y=0.2174±0.2536, z=0.2520±0.2362
+scale=0.112, failed=0/20, x=0.2176±0.2533, y=0.2156±0.2547, z=0.2634±0.2363
+scale=0.123, failed=0/20, x=0.2213±0.2524, y=0.2196±0.2547, z=0.2724±0.2346
+scale=0.135, failed=0/20, x=0.2269±0.2498, y=0.2234±0.2532, z=0.2832±0.2315
+scale=0.147, failed=0/20, x=0.2386±0.2457, y=0.2346±0.2510, z=0.2941±0.2258
+scale=0.158, failed=0/20, x=0.2445±0.2427, y=0.2392±0.2486, z=0.3035±0.2280
+scale=0.170, failed=0/20, x=0.2438±0.2433, y=0.2383±0.2494, z=0.3116±0.2264
+scale=0.182, failed=0/20, x=0.2461±0.2420, y=0.2389±0.2492, z=0.3208±0.2241
+scale=0.193, failed=0/20, x=0.2491±0.2407, y=0.2461±0.2459, z=0.3306±0.2232
+scale=0.205, failed=0/20, x=0.3158±0.2867, y=0.3184±0.2881, z=0.3913±0.2511
+scale=0.217, failed=0/20, x=0.3576±0.2980, y=0.3555±0.3021, z=0.4337±0.2554
+scale=0.228, failed=0/20, x=0.3624±0.2977, y=0.3584±0.3042, z=0.4431±0.2557
+scale=0.240, failed=0/20, x=0.3616±0.2994, y=0.3575±0.3055, z=0.4502±0.2563
+scale=0.252, failed=0/20, x=0.3664±0.2972, y=0.3649±0.3018, z=0.4573±0.2546
+scale=0.263, failed=0/20, x=0.3681±0.2950, y=0.3625±0.3041, z=0.4647±0.2527
+scale=0.275, failed=0/20, x=0.3705±0.2931, y=0.3669±0.3021, z=0.4680±0.2521
+scale=0.287, failed=0/20, x=0.3711±0.2933, y=0.3669±0.3026, z=0.4749±0.2513
+scale=0.298, failed=0/20, x=0.3763±0.2901, y=0.3727±0.2988, z=0.4811±0.2495
+scale=0.310, failed=0/20, x=0.3745±0.2918, y=0.3712±0.3006, z=0.4853±0.2501
+scale=0.322, failed=0/20, x=0.3797±0.2879, y=0.3734±0.3003, z=0.4904±0.2497
+scale=0.333, failed=0/20, x=0.3867±0.2849, y=0.3822±0.2986, z=0.4963±0.2488
+scale=0.345, failed=0/20, x=0.3837±0.2867, y=0.3798±0.2977, z=0.5103±0.2496
+scale=0.357, failed=0/20, x=0.3878±0.2840, y=0.3831±0.2963, z=0.5076±0.2475
+scale=0.368, failed=0/20, x=0.3855±0.2865, y=0.3816±0.2998, z=0.5088±0.2466
+scale=0.380, failed=0/20, x=0.3890±0.2848, y=0.3875±0.2972, z=0.5232±0.2490
+scale=0.392, failed=0/20, x=0.3912±0.2845, y=0.3896±0.2972, z=0.5285±0.2502
+scale=0.403, failed=0/20, x=0.3959±0.2826, y=0.3649±0.2811, z=0.5325±0.2507
+scale=0.415, failed=0/20, x=0.3957±0.2836, y=0.3677±0.2811, z=0.5448±0.2542
+scale=0.427, failed=0/20, x=0.4030±0.2813, y=0.3704±0.2823, z=0.5135±0.2494
+scale=0.438, failed=0/20, x=0.4113±0.2804, y=0.3777±0.2816, z=0.5223±0.2526
+scale=0.450, failed=0/20, x=0.4130±0.2897, y=0.3806±0.2845, z=0.5330±0.2576
+scale=0.462, failed=1/20, x=0.4224±0.2909, y=0.3873±0.2855, z=0.5060±0.2562
+scale=0.473, failed=1/20, x=0.3987±0.2883, y=0.3622±0.2793, z=0.4918±0.2493
+scale=0.485, failed=1/20, x=0.4470±0.2894, y=0.3870±0.2689, z=0.4976±0.2462
+scale=0.497, failed=2/20, x=0.4215±0.2830, y=0.3831±0.2832, z=0.5109±0.2489
+scale=0.508, failed=2/20, x=0.4315±0.2756, y=0.3952±0.2730, z=0.5197±0.2524
+scale=0.520, failed=2/20, x=0.4236±0.2819, y=0.3862±0.2818, z=0.5189±0.2486
+scale=0.532, failed=2/20, x=0.4213±0.2806, y=0.4277±0.2861, z=0.5496±0.2477
+scale=0.543, failed=2/20, x=0.4222±0.2808, y=0.4293±0.2884, z=0.5548±0.2506
+scale=0.555, failed=3/20, x=0.4414±0.2799, y=0.4535±0.2844, z=0.5420±0.2464
+scale=0.567, failed=3/20, x=0.4493±0.2748, y=0.4623±0.2795, z=0.5462±0.2463
+scale=0.578, failed=3/20, x=0.4534±0.2750, y=0.4617±0.2844, z=0.5495±0.2473
+scale=0.590, failed=3/20, x=0.4674±0.2684, y=0.4794±0.2720, z=0.5582±0.2387
+scale=0.602, failed=3/20, x=0.4667±0.2740, y=0.4737±0.2832, z=0.5559±0.2469
+scale=0.613, failed=3/20, x=0.4859±0.2855, y=0.4857±0.2878, z=0.4619±0.2401
+scale=0.625, failed=4/20, x=0.4952±0.2849, y=0.4947±0.2870, z=0.4643±0.2395
+scale=0.637, failed=4/20, x=0.4815±0.2841, y=0.4844±0.2843, z=0.4822±0.2374
+scale=0.648, failed=4/20, x=0.4887±0.2947, y=0.4891±0.2975, z=0.4815±0.2398
+scale=0.660, failed=5/20, x=0.4698±0.2915, y=0.4713±0.2922, z=0.4993±0.2383
+scale=0.672, failed=5/20, x=0.4743±0.2899, y=0.4808±0.2812, z=0.4662±0.2272
+scale=0.683, failed=5/20, x=0.4985±0.2977, y=0.5127±0.2827, z=0.4510±0.2336
+scale=0.695, failed=6/20, x=0.5210±0.3001, y=0.4963±0.2820, z=0.4260±0.2213
+scale=0.707, failed=6/20, x=0.5228±0.3005, y=0.4980±0.2826, z=0.4269±0.2219
+scale=0.718, failed=6/20, x=0.4822±0.2964, y=0.4982±0.2841, z=0.4316±0.2221
+scale=0.730, failed=6/20, x=0.4842±0.2963, y=0.4987±0.2853, z=0.4331±0.2237
+scale=0.742, failed=6/20, x=0.4819±0.2955, y=0.4972±0.2874, z=0.4296±0.2227
+scale=0.753, failed=6/20, x=0.4932±0.2876, y=0.5053±0.2772, z=0.4378±0.2157
+scale=0.765, failed=6/20, x=0.5392±0.2860, y=0.5392±0.2823, z=0.4576±0.2342
+scale=0.777, failed=7/20, x=0.5587±0.2901, y=0.5161±0.2889, z=0.4710±0.2402
+scale=0.788, failed=7/20, x=0.5612±0.2887, y=0.5205±0.2855, z=0.4729±0.2407
+scale=0.800, failed=7/20, x=0.5606±0.2894, y=0.5232±0.2825, z=0.4768±0.2389

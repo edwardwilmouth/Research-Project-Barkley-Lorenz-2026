@@ -1,0 +1,8 @@
+terms_removed,model_error,prediction_horizon,failed_early,status
+0,0.0,10.99,False,ok
+1,0.030668955334640455,0.28,False,ok
+2,0.04413193857597776,0.22,True,blowup_event
+3,0.05440607749346598,0.2,True,blowup_event
+4,0.10079313195896636,0.21,True,blowup_event
+5,0.3339769293680545,0.12,True,blowup_event
+6,0.46143463639614735,0.17,True,blowup_event

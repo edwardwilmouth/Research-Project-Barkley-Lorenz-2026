@@ -1,0 +1,7 @@
+model,accuracy,n_train,n_test,test_stable_count,test_statistical_count,cm_true_stat_pred_stat,cm_true_stat_pred_stable,cm_true_stable_pred_stat,cm_true_stable_pred_stable
+sparse_quadratic_sensitivity_formula_old_train,0.8686868686868687,199,99,58,41,36,5,8,50
+random_forest_raw_plus_sensitivity_old_train,0.8484848484848485,199,99,58,41,35,6,9,49
+raw_plus_sensitivity_logistic_old_train,0.797979797979798,199,99,58,41,30,11,9,49
+raw_direction_logistic_old_train,0.797979797979798,199,99,58,41,30,11,9,49
+sensitivity_logistic_old_train,0.7474747474747475,199,99,58,41,28,13,12,46
+majority_baseline_old_train,0.5858585858585859,199,99,58,41,0,41,0,58

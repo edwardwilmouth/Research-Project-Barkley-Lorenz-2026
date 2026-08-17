@@ -1,0 +1,7 @@
+model,mean_accuracy,std_accuracy
+"Quadratic logistic, sensitivities",0.8693589743589744,0.062009945969010126
+One-feature best threshold,0.8492462311557789,
+"Sparse logistic, all sensitivities",0.8292307692307691,0.042680178457172535
+Best two-feature linear rule,0.8242307692307692,0.026719006819935994
+"Linear logistic, all sensitivities",0.824102564102564,0.04746811103003813
+Majority baseline,0.5577889447236181,

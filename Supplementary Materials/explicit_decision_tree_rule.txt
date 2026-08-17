@@ -1,0 +1,10 @@
+|--- alpha_nonzero_prime <= -0.32
+|   |--- z_star_prime <= -47.59
+|   |   |--- class: 1
+|   |--- z_star_prime >  -47.59
+|   |   |--- class: 1
+|--- alpha_nonzero_prime >  -0.32
+|   |--- alpha_nonzero_prime <= 0.26
+|   |   |--- class: 0
+|   |--- alpha_nonzero_prime >  0.26
+|   |   |--- class: 0

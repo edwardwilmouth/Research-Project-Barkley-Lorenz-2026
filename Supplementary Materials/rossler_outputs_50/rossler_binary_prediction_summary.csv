@@ -1,0 +1,9 @@
+model,features,cv_accuracy_mean,cv_accuracy_std,n,positive_label,negative_label,n_features
+logistic,raw_plus_sensitivity,0.9310344827586207,0.021808811449437106,145,statistical / attractor reorganisation,loss of equilibrium structure,48.0
+random_forest,sensitivity_only,0.8965517241379312,0.04876598490941709,145,statistical / attractor reorganisation,loss of equilibrium structure,15.0
+sparse_quadratic_logistic,sensitivity_only,0.8965517241379312,0.04876598490941709,145,statistical / attractor reorganisation,loss of equilibrium structure,15.0
+logistic,raw_direction,0.8965517241379309,0.021808811449437106,145,statistical / attractor reorganisation,loss of equilibrium structure,33.0
+logistic,sensitivity_only,0.8965517241379309,0.021808811449437106,145,statistical / attractor reorganisation,loss of equilibrium structure,15.0
+random_forest,raw_plus_sensitivity,0.8965517241379309,0.04361762289887421,145,statistical / attractor reorganisation,loss of equilibrium structure,48.0
+random_forest,raw_direction,0.8551724137931034,0.03378606541769899,145,statistical / attractor reorganisation,loss of equilibrium structure,33.0
+majority_baseline,none,0.8137931034482758,0.016893032708849485,145,statistical / attractor reorganisation,loss of equilibrium structure,

@@ -1,0 +1,5 @@
+feature,best_rule,threshold,direction,accuracy
+alpha_nonzero_prime,alpha_nonzero_prime <= -0.0395427 -> stable collapse,-0.0395426885319016,<=,0.8492462311557789
+k_prime,k_prime >= -0.217642 -> stable collapse,-0.217641700004216,>=,0.7688442211055276
+z_star_prime,z_star_prime <= 18.3811 -> stable collapse,18.381052548210874,<=,0.6733668341708543
+x_star_sq_prime,x_star_sq_prime <= 41.9549 -> stable collapse,41.95486738254317,<=,0.628140703517588

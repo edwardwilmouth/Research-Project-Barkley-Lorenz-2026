@@ -1,0 +1,201 @@
+seed,lambda_stat,lambda_blowup,lambda_z_collapse,lambda_struct,lambda_stable_nonzero,lambda_origin,lambda_fail,failure_mechanism,tied_failure_mechanisms,num_tied_mechanisms,stat_before_struct,stat_equals_stable_nonzero,stable_nonzero_before_struct,origin_before_struct,blowup_equals_struct
+0,0.4,1.75,,1.85,,,0.4,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,False
+1,,0.55,,0.55,0.5,,0.5,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,False,False,True,False,True
+2,0.30000000000000004,1.9500000000000002,0.55,1.9500000000000002,0.35000000000000003,,0.30000000000000004,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,True
+3,0.25,0.4,0.30000000000000004,0.4,0.25,,0.25,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + statistical / attractor reorganisation,2,True,True,True,False,True
+4,0.1,0.5,4.2,,3.6500000000000004,,0.1,statistical / attractor reorganisation,statistical / attractor reorganisation,1,False,False,False,False,False
+5,0.25,0.8,0.6000000000000001,0.8,0.55,,0.25,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,True
+6,0.05,0.9500000000000001,0.05,0.4,0.05,0.4,0.05,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,False,False
+7,0.30000000000000004,0.75,0.4,0.75,0.30000000000000004,3.5,0.30000000000000004,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + statistical / attractor reorganisation,2,True,True,True,False,True
+8,0.2,1.1,0.2,4.2,0.2,0.75,0.2,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,True,False
+9,0.1,,0.1,0.6000000000000001,0.1,0.6000000000000001,0.1,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,False,False
+10,0.2,0.55,0.2,0.55,0.15000000000000002,1.2000000000000002,0.15000000000000002,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,True
+11,0.35000000000000003,1.25,1.1,1.25,0.35000000000000003,,0.35000000000000003,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + statistical / attractor reorganisation,2,True,True,True,False,True
+12,1.4000000000000001,1.7000000000000002,,1.7000000000000002,,,1.4000000000000001,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,True
+13,0.2,0.35000000000000003,0.2,0.35000000000000003,0.2,,0.2,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,False,True
+14,0.1,1.1500000000000001,0.1,0.65,0.1,0.65,0.1,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,False,False
+15,0.25,1.1,0.5,1.1,0.4,,0.25,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,True
+16,0.2,,0.25,1.1,0.2,1.1,0.2,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + statistical / attractor reorganisation,2,True,True,True,False,False
+17,0.65,1.6500000000000001,,1.6500000000000001,1.5,,0.65,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,True
+18,0.45,0.9,0.6000000000000001,0.9,0.5,,0.45,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,True
+19,0.2,0.8,,0.8500000000000001,,,0.2,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,False
+20,,0.4,,0.4,,,0.4,blow-up / invalid dynamics,blow-up / invalid dynamics + loss of nonzero equilibrium pair,2,False,False,False,False,True
+21,0.1,,0.1,0.6000000000000001,0.1,0.6000000000000001,0.1,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,False,False
+22,0.25,1.1500000000000001,0.30000000000000004,0.8,0.30000000000000004,0.8,0.25,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,False
+23,0.25,1.4000000000000001,0.25,1.4000000000000001,0.2,1.85,0.2,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,True
+24,0.15000000000000002,,0.15000000000000002,0.8500000000000001,0.1,0.8500000000000001,0.1,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,False
+25,0.15000000000000002,,0.15000000000000002,1.7000000000000002,0.1,1.7000000000000002,0.1,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,False
+26,0.2,0.35000000000000003,0.2,0.35000000000000003,0.2,,0.2,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,False,True
+27,0.25,0.8,0.45,0.8,0.35000000000000003,,0.25,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,True
+28,0.25,1.75,0.25,1.75,0.2,2.3000000000000003,0.2,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,True
+29,0.25,0.5,0.25,0.5,0.2,1.25,0.2,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,True
+30,0.15000000000000002,0.65,0.15000000000000002,0.65,0.15000000000000002,1.0,0.15000000000000002,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,False,True
+31,0.25,0.65,,0.65,,,0.25,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,True
+32,0.30000000000000004,1.7000000000000002,0.30000000000000004,1.7000000000000002,0.25,,0.25,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,True
+33,0.35000000000000003,0.9,,0.9,,,0.35000000000000003,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,True
+34,0.35000000000000003,0.8,0.5,0.8,0.4,,0.35000000000000003,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,True
+35,0.1,1.25,0.1,0.5,0.1,0.5,0.1,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,False,False
+36,0.30000000000000004,1.2000000000000002,,1.3,,,0.30000000000000004,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,False
+37,0.2,3.1500000000000004,0.2,0.75,0.15000000000000002,0.75,0.15000000000000002,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,False
+38,0.1,0.5,,0.55,,,0.1,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,False
+39,0.15000000000000002,1.05,,1.05,0.8,,0.15000000000000002,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,True
+40,0.5,0.9500000000000001,0.5,0.9500000000000001,0.45,,0.45,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,True
+41,3.0500000000000003,,3.1500000000000004,,2.95,,2.95,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,False,False,False,False,False
+42,0.5,1.0,0.75,1.0,0.65,,0.5,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,True
+43,0.15000000000000002,1.6,0.15000000000000002,1.6500000000000001,0.1,1.7000000000000002,0.1,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,False
+44,0.45,1.2000000000000002,,1.3,,,0.45,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,False
+45,0.4,1.25,1.1,1.25,,,0.4,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,True
+46,0.1,0.5,0.1,0.5,0.1,,0.1,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,False,True
+47,0.1,,0.1,0.55,0.1,0.55,0.1,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,False,False
+48,0.75,1.25,,1.25,0.4,,0.4,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,True
+49,0.1,,0.1,3.25,0.1,3.25,0.1,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,False,False
+50,0.5,1.3,1.25,1.3,,,0.5,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,True
+51,0.30000000000000004,1.6500000000000001,1.4000000000000001,,1.35,,0.30000000000000004,statistical / attractor reorganisation,statistical / attractor reorganisation,1,False,False,False,False,False
+52,0.2,0.6000000000000001,1.1,0.6000000000000001,1.0,,0.2,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,True
+53,0.6000000000000001,1.25,0.6000000000000001,1.25,0.5,,0.5,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,True
+54,0.15000000000000002,4.9,0.15000000000000002,0.4,0.1,0.4,0.1,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,False
+55,0.25,0.35000000000000003,0.25,0.35000000000000003,0.2,,0.2,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,True
+56,0.25,0.45,0.4,0.45,0.30000000000000004,1.5,0.25,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,True
+57,0.15000000000000002,0.9,0.8500000000000001,0.9,0.65,,0.15000000000000002,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,True
+58,0.1,0.7000000000000001,0.1,0.5,0.1,0.5,0.1,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,False,False
+59,0.25,0.75,,0.75,,,0.25,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,True
+60,0.25,0.9,,0.9,,,0.25,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,True
+61,0.7000000000000001,0.9500000000000001,0.7000000000000001,0.9500000000000001,0.65,,0.65,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,True
+62,0.30000000000000004,0.7000000000000001,0.30000000000000004,0.7000000000000001,0.25,,0.25,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,True
+63,0.1,,0.1,0.6000000000000001,0.05,0.6000000000000001,0.05,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,False
+64,0.1,,0.1,0.7000000000000001,0.1,0.7000000000000001,0.1,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,False,False
+65,0.2,4.15,4.0,4.15,,,0.2,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,True
+66,0.2,1.4500000000000002,0.2,1.4500000000000002,0.15000000000000002,2.1,0.15000000000000002,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,True
+67,0.15000000000000002,1.25,0.30000000000000004,1.25,0.25,3.4000000000000004,0.15000000000000002,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,True
+68,0.05,,0.05,0.5,0.05,0.5,0.05,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,False,False
+69,0.2,,1.2000000000000002,2.3000000000000003,1.1500000000000001,2.3000000000000003,0.2,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,False
+70,0.35000000000000003,1.0,0.9500000000000001,1.0,0.9500000000000001,,0.35000000000000003,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,True
+71,0.2,,0.2,,0.15000000000000002,,0.15000000000000002,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,False,False,False,False,False
+72,0.2,0.8,0.30000000000000004,0.8,0.25,0.8500000000000001,0.2,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,True
+73,0.1,2.5500000000000003,0.1,0.65,0.05,0.65,0.05,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,False
+74,0.15000000000000002,0.9,,0.9500000000000001,,,0.15000000000000002,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,False
+75,0.1,,0.1,0.7000000000000001,0.1,0.7000000000000001,0.1,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,False,False
+76,0.7000000000000001,3.2,0.9,3.2,0.30000000000000004,,0.30000000000000004,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,True
+77,0.2,0.65,,0.65,,,0.2,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,True
+78,0.25,,0.25,2.5500000000000003,0.15000000000000002,2.5500000000000003,0.15000000000000002,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,False
+79,0.15000000000000002,0.55,,0.55,,,0.15000000000000002,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,True
+80,0.15000000000000002,1.8,0.2,0.9500000000000001,0.15000000000000002,0.9500000000000001,0.15000000000000002,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + statistical / attractor reorganisation,2,True,True,True,False,False
+81,0.30000000000000004,,0.30000000000000004,1.35,0.30000000000000004,1.35,0.30000000000000004,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,False,False
+82,0.1,,0.1,0.65,0.1,0.65,0.1,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,False,False
+83,0.45,2.4000000000000004,1.75,2.4000000000000004,1.5,,0.45,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,True
+84,0.1,2.8000000000000003,0.1,0.45,0.05,0.45,0.05,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,False
+85,0.6000000000000001,0.9500000000000001,0.6000000000000001,0.9500000000000001,0.5,,0.5,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,True
+86,0.2,3.95,0.9,3.95,0.8,4.65,0.2,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,True
+87,0.45,1.2000000000000002,,1.2000000000000002,,,0.45,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,True
+88,0.2,0.8500000000000001,0.2,0.8500000000000001,0.15000000000000002,0.9,0.15000000000000002,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,True
+89,0.30000000000000004,0.5,0.9,0.5,0.4,0.9,0.30000000000000004,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,True
+90,0.25,0.55,,0.55,,,0.25,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,True
+91,0.1,,0.1,0.75,0.1,0.75,0.1,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,False,False
+92,0.35000000000000003,0.7000000000000001,0.35000000000000003,0.7000000000000001,0.30000000000000004,0.75,0.30000000000000004,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,True
+93,0.2,0.6000000000000001,0.55,0.6000000000000001,,,0.2,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,True
+94,0.30000000000000004,0.6000000000000001,0.30000000000000004,0.6000000000000001,0.25,1.6,0.25,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,True
+95,0.35000000000000003,0.75,,0.75,,,0.35000000000000003,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,True
+96,0.1,,0.1,1.2000000000000002,0.1,1.2000000000000002,0.1,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,False,False
+97,0.1,1.35,0.1,1.35,0.1,,0.1,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,False,True
+98,0.25,0.8500000000000001,0.25,0.8500000000000001,0.2,,0.2,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,True
+99,0.15000000000000002,0.7000000000000001,1.3,0.7000000000000001,1.1500000000000001,,0.15000000000000002,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,True
+100,0.9500000000000001,1.4500000000000002,1.0,1.6,0.75,,0.75,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,False
+101,0.25,0.5,0.4,0.5,0.35000000000000003,,0.25,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,True
+102,0.1,,0.1,0.7000000000000001,0.05,0.7000000000000001,0.05,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,False
+103,0.2,1.25,0.30000000000000004,,0.2,0.8,0.2,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + statistical / attractor reorganisation,2,False,True,False,False,False
+104,0.1,,0.1,1.4500000000000002,0.1,1.4500000000000002,0.1,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,False,False
+105,0.1,,0.1,0.45,0.1,0.45,0.1,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,False,False
+106,0.30000000000000004,,0.30000000000000004,2.0500000000000003,0.25,2.0500000000000003,0.25,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,False
+107,0.30000000000000004,0.55,0.45,0.55,0.4,,0.30000000000000004,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,True
+108,0.2,0.6000000000000001,,0.7000000000000001,,,0.2,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,False
+109,0.1,,0.1,1.05,0.05,1.05,0.05,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,False
+110,0.5,0.8,0.5,0.8500000000000001,0.4,,0.4,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,False
+111,0.4,1.2000000000000002,0.4,1.05,0.25,1.05,0.25,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,False
+112,0.1,0.75,0.1,0.75,0.1,0.9500000000000001,0.1,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,False,True
+113,0.15000000000000002,0.55,0.15000000000000002,0.55,0.1,1.75,0.1,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,True
+114,0.15000000000000002,1.0,0.15000000000000002,2.1,0.1,1.05,0.1,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,True,False
+115,0.30000000000000004,0.55,0.4,0.55,0.35000000000000003,,0.30000000000000004,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,True
+116,0.25,1.8,1.5,1.8,1.4500000000000002,,0.25,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,True
+117,0.15000000000000002,,0.15000000000000002,0.75,0.1,0.75,0.1,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,False
+118,0.15000000000000002,,0.15000000000000002,1.7000000000000002,0.15000000000000002,1.7000000000000002,0.15000000000000002,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,False,False
+119,0.1,,0.1,1.2000000000000002,0.1,1.2000000000000002,0.1,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,False,False
+120,0.30000000000000004,3.0,,3.0,1.55,,0.30000000000000004,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,True
+121,0.1,0.45,,0.45,,,0.1,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,True
+122,0.35000000000000003,1.5,,1.5,,,0.35000000000000003,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,True
+123,0.1,,0.15000000000000002,0.65,0.15000000000000002,0.65,0.1,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,False
+124,0.7000000000000001,0.8,0.7000000000000001,0.8,0.6000000000000001,0.9500000000000001,0.6000000000000001,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,True
+125,0.2,0.4,0.30000000000000004,0.4,0.30000000000000004,,0.2,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,True
+126,0.15000000000000002,,0.15000000000000002,0.45,0.1,0.45,0.1,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,False
+127,0.35000000000000003,0.55,0.35000000000000003,0.55,0.30000000000000004,,0.30000000000000004,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,True
+128,0.15000000000000002,0.65,0.4,0.65,0.30000000000000004,,0.15000000000000002,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,True
+129,0.30000000000000004,0.6000000000000001,0.30000000000000004,0.6000000000000001,0.25,,0.25,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,True
+130,0.2,1.1500000000000001,0.2,1.1500000000000001,0.15000000000000002,,0.15000000000000002,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,True
+131,0.1,1.5,0.1,0.8,0.1,0.8,0.1,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,False,False
+132,0.1,4.65,0.1,0.55,0.05,0.55,0.05,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,False
+133,0.1,0.75,0.1,0.75,0.05,0.8,0.05,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,True
+134,0.30000000000000004,1.35,0.4,0.8500000000000001,0.35000000000000003,0.8500000000000001,0.30000000000000004,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,False
+135,0.2,0.4,0.8500000000000001,0.45,0.30000000000000004,,0.2,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,False
+136,0.15000000000000002,0.65,0.45,0.65,0.35000000000000003,,0.15000000000000002,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,True
+137,0.15000000000000002,1.4500000000000002,0.15000000000000002,0.9500000000000001,0.1,0.9500000000000001,0.1,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,False
+138,0.15000000000000002,2.15,0.15000000000000002,0.75,0.1,0.75,0.1,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,False
+139,0.5,0.7000000000000001,0.55,0.7000000000000001,0.5,,0.5,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + statistical / attractor reorganisation,2,True,True,True,False,True
+140,0.1,0.75,0.1,0.75,0.1,,0.1,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,False,True
+141,0.1,2.5,0.1,2.5,0.05,3.1,0.05,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,True
+142,0.35000000000000003,0.45,0.4,0.45,0.4,,0.35000000000000003,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,True
+143,0.1,,0.1,,0.1,,0.1,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,False,True,False,False,False
+144,0.25,0.8500000000000001,,0.8500000000000001,,,0.25,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,True
+145,0.05,1.1,0.05,0.5,0.05,0.5,0.05,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,False,False
+146,0.1,,0.1,0.75,0.1,0.75,0.1,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,False,False
+147,0.2,1.25,,1.25,,,0.2,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,True
+148,0.1,0.55,,0.65,0.6000000000000001,,0.1,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,False
+149,0.25,0.7000000000000001,,0.7000000000000001,,,0.25,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,True
+150,0.1,,0.1,0.5,0.05,0.5,0.05,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,False
+151,0.30000000000000004,1.55,0.30000000000000004,2.4000000000000004,0.25,0.9,0.25,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,True,False
+152,0.2,,0.2,1.25,0.15000000000000002,1.25,0.15000000000000002,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,False
+153,0.25,3.3000000000000003,0.25,1.3,0.2,1.3,0.2,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,False
+154,0.2,0.65,,0.65,,,0.2,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,True
+155,0.15000000000000002,0.55,,0.55,,,0.15000000000000002,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,True
+156,0.2,,0.2,0.9500000000000001,0.2,0.9500000000000001,0.2,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,False,False
+157,0.15000000000000002,0.55,0.75,0.55,0.7000000000000001,,0.15000000000000002,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,True
+158,0.05,0.8,0.05,0.45,0.05,0.45,0.05,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,False,False
+159,0.1,0.7000000000000001,0.45,0.55,0.5,0.55,0.1,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,False
+160,0.15000000000000002,1.5,0.15000000000000002,1.0,0.15000000000000002,1.0,0.15000000000000002,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,False,False
+161,0.55,,2.5500000000000003,,1.55,,0.55,statistical / attractor reorganisation,statistical / attractor reorganisation,1,False,False,False,False,False
+162,0.15000000000000002,0.5,,0.5,,,0.15000000000000002,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,True
+163,0.2,1.2000000000000002,0.2,1.25,0.15000000000000002,1.6,0.15000000000000002,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,False
+164,0.1,0.55,0.1,0.5,0.05,0.5,0.05,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,False
+165,0.15000000000000002,0.65,,0.65,,,0.15000000000000002,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,True
+166,0.30000000000000004,,,,,,0.30000000000000004,statistical / attractor reorganisation,statistical / attractor reorganisation,1,False,False,False,False,False
+167,0.15000000000000002,0.5,,0.5,,,0.15000000000000002,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,True
+168,0.15000000000000002,1.3,0.15000000000000002,1.3,0.1,1.6,0.1,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,True
+169,0.9500000000000001,1.7000000000000002,0.9500000000000001,1.75,0.75,2.1,0.75,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,False
+170,0.2,1.1,0.2,1.1,0.15000000000000002,,0.15000000000000002,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,True
+171,0.15000000000000002,0.65,,0.65,,,0.15000000000000002,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,True
+172,0.35000000000000003,0.65,0.45,0.7000000000000001,0.4,,0.35000000000000003,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,False
+173,0.2,,0.7000000000000001,2.15,0.5,2.15,0.2,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,False
+174,0.15000000000000002,0.75,0.15000000000000002,0.75,0.1,1.4000000000000001,0.1,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,True
+175,0.15000000000000002,,,,3.6500000000000004,,0.15000000000000002,statistical / attractor reorganisation,statistical / attractor reorganisation,1,False,False,False,False,False
+176,0.15000000000000002,0.65,0.15000000000000002,0.65,0.15000000000000002,1.5,0.15000000000000002,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,False,True
+177,0.2,0.8,0.2,0.8,0.15000000000000002,0.9,0.15000000000000002,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,True
+178,0.55,1.4500000000000002,,1.6500000000000001,,,0.55,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,False
+179,0.7000000000000001,0.8,,0.8,,,0.7000000000000001,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,True
+180,0.1,1.4000000000000001,0.1,0.8,0.1,0.8,0.1,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,False,False
+181,0.1,0.8,0.1,0.7000000000000001,0.1,0.7000000000000001,0.1,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,False,False
+182,0.4,1.25,0.55,1.25,0.5,4.1000000000000005,0.4,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,True
+183,0.15000000000000002,0.75,0.7000000000000001,0.75,0.5,,0.15000000000000002,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,True
+184,0.30000000000000004,2.9000000000000004,1.6500000000000001,2.95,1.3,,0.30000000000000004,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,False
+185,0.35000000000000003,2.0500000000000003,,2.0500000000000003,,,0.35000000000000003,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,True
+186,0.15000000000000002,0.6000000000000001,,0.6000000000000001,,,0.15000000000000002,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,True
+187,0.05,0.75,0.05,0.55,0.05,0.55,0.05,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,False,False
+188,0.2,0.5,0.45,0.5,0.4,,0.2,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,True
+189,0.30000000000000004,0.7000000000000001,0.30000000000000004,0.75,0.25,1.1500000000000001,0.25,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,False
+190,0.25,0.5,,0.5,0.15000000000000002,,0.15000000000000002,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,True
+191,0.25,0.55,,0.55,,,0.25,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,True
+192,0.2,0.5,1.4500000000000002,0.5,0.35000000000000003,,0.2,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,True
+193,2.25,,2.25,,1.6,,1.6,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,False,False,False,False,False
+194,0.30000000000000004,1.4000000000000001,0.8,1.4000000000000001,0.35000000000000003,,0.30000000000000004,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,True,False,True
+195,0.1,1.55,0.1,1.6500000000000001,0.1,,0.1,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse + variance collapse + statistical / attractor reorganisation,3,True,True,True,False,False
+196,0.25,2.3000000000000003,,2.75,,,0.25,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,False
+197,0.8,1.75,,1.75,,,0.8,statistical / attractor reorganisation,statistical / attractor reorganisation,1,True,False,False,False,True
+198,0.65,1.1500000000000001,0.75,1.1500000000000001,0.6000000000000001,,0.6000000000000001,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,True
+199,0.2,2.0500000000000003,0.2,0.9,0.15000000000000002,0.9,0.15000000000000002,stable nonzero fixed-point collapse,stable nonzero fixed-point collapse,1,True,False,True,False,False

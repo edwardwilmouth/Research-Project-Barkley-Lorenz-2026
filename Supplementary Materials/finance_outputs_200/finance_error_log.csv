@@ -1,0 +1,3 @@
+seed,error,traceback,elapsed_seconds,failure_mechanism,timeout_seconds
+23,Seed exceeded timeout of 360 seconds,,360.0286772251129,timeout / excessive solver runtime,360
+46,Seed exceeded timeout of 360 seconds,,360.1100525856018,timeout / excessive solver runtime,360

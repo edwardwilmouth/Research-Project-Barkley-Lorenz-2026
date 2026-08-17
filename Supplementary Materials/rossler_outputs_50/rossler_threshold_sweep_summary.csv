@@ -1,0 +1,5 @@
+tau_js,n,stat_before_struct_count,stat_before_struct_fraction,count_statistical___attractor_reorganisation,count_blow_up___invalid_dynamics,count_loss_of_equilibrium_structure,count_variance_collapse,count_stable_equilibrium_collapse
+0.2,200,170,0.85,196,4,,,
+0.3,200,115,0.575,118,53,27.0,2.0,
+0.4,200,72,0.36,64,86,39.0,10.0,1.0
+0.5,200,64,0.32,43,99,39.0,18.0,1.0

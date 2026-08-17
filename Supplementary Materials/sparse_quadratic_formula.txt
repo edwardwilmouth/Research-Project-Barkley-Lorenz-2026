@@ -1,0 +1,6 @@
+Formula in standardised polynomial variables:
+-4.936 * alpha_nonzero_prime -1.805 * z_star_prime^2 +1.260 * alpha_nonzero_prime x_star_sq_prime +0.851 * k_prime^2 +0.819 * k_prime x_star_sq_prime +0.602 * x_star_sq_prime +0.538 * x_star_sq_prime^2 +0.519 * alpha_nonzero_prime^2 +0.285 * alpha_nonzero_prime z_star_prime -0.145 * alpha_nonzero_prime k_prime -0.072 * z_star_prime +0.782
+
+Decision rule:
+formula > 0 -> stable nonzero fixed-point collapse
+formula < 0 -> statistical / attractor reorganisation

@@ -1,0 +1,3 @@
+S(d) = -4.9361*alpha_nonzero_prime -1.8048*z_star_prime^2 +1.2612*alpha_nonzero_prime x_star_sq_prime +0.8524*k_prime^2 +0.8200*k_prime x_star_sq_prime +0.6018*x_star_sq_prime +0.5378*x_star_sq_prime^2 +0.5199*alpha_nonzero_prime^2 +0.2846*alpha_nonzero_prime z_star_prime -0.1427*alpha_nonzero_prime k_prime -0.0721*z_star_prime +0.7813
+S(d) > 0 -> stable nonzero fixed-point collapse
+S(d) < 0 -> statistical / attractor reorganisation

@@ -1,0 +1,2 @@
+seed,lambda_blowup_dense,lambda_struct_dense,lambda_stat_dense,visual_lambda_before,visual_lambda_after,status_before,status_after,runtime_minutes
+233,0.476,0.476,0.464,0.474,0.476,ok,blowup_event at t=0.364773,10.119407912095388

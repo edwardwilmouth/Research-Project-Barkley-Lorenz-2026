@@ -1,0 +1,4 @@
+model,mean_accuracy,std_accuracy,fold_scores
+Full quadratic sensitivities,0.8693589743589744,0.062009945969010126,[0.9   0.9   0.925 0.75  0.872]
+Sparse quadratic sensitivities,0.8593589743589742,0.029705435298258785,[0.875 0.875 0.875 0.8   0.872]
+Linear sensitivities,0.824102564102564,0.04746811103003813,[0.9   0.825 0.825 0.75  0.821]

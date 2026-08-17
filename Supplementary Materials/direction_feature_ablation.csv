@@ -1,0 +1,6 @@
+feature_set,n_features,features,mean_accuracy,std_accuracy,fold_scores
+All features,9,"d_a_x, d_b_x, d_a_y, d_b_y, d_c_y, d_a_z, d_b_z, d_norm, d_max_abs",0.8194871794871794,0.0962756493484318,[0.925 0.8   0.825 0.65  0.897]
+Top four,4,"d_b_x, d_a_z, d_a_x, d_a_y",0.7691025641025642,0.06895290868442082,[0.85  0.75  0.775 0.65  0.821]
+All except d_b_x,8,"d_a_x, d_a_y, d_b_y, d_c_y, d_a_z, d_b_z, d_norm, d_max_abs",0.7589743589743589,0.05976752024304362,[0.8   0.825 0.675 0.7   0.795]
+Only d_b_x,1,d_b_x,0.6787179487179487,0.046659269630718155,[0.625 0.7   0.7   0.625 0.744]
+Only magnitude,2,"d_norm, d_max_abs",0.5726923076923077,0.046224305192534204,[0.55  0.65  0.525 0.6   0.538]

@@ -1,0 +1,5 @@
+tau_js,n,stat_before_struct_count,stat_before_struct_fraction,count_statistical__attractor_reorganisation,count_stable_nonzero_fixed_point_collapse,count_blow_up__invalid_dynamics
+0.2,100,95,0.95,62,38,
+0.3,100,94,0.94,41,58,1.0
+0.4,100,93,0.93,34,64,2.0
+0.5,100,91,0.91,29,67,4.0
